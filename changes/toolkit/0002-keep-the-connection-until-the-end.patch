@@ -1,0 +1,15 @@
+NSR: about one program in forty crashed while its window closed. A second thread, for panels and
+popups, borrows the connection to the compositor. At the end the event loop closed the connection
+while that thread was still tidying up. Now it stays open until the process ends, which closes it.
+
+--- a/iced/winit/src/lib.rs
++++ b/iced/winit/src/lib.rs
+@@ -102,6 +102,8 @@
+     // TODO this is new..
+     let graphics_settings = settings.clone().into();
+     let display_handle = event_loop.owned_display_handle();
++    // The thread for layer surfaces borrows this connection and may outlive the event loop.
++    std::mem::forget(display_handle.clone());
+ 
+     let (event_sender, event_receiver) = mpsc::unbounded();
+     let (proxy, worker): (Proxy<<P as Program>::Message>, _) =
