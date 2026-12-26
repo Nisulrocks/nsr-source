@@ -28,7 +28,7 @@ done
 
 # Cargo takes such crates for unchangeable and would use what it built before.
 if [[ "$(cat "$3/.nsr-toolkit" 2>/dev/null)" != "$sum" ]]; then
-    rm -rf "$3"/*/{build/iced_winit,.fingerprint/iced_winit-*,build/iced_winit-*}
+    rm -rf "$3"/*/{build/iced_winit,.fingerprint/iced_winit-*,build/iced_winit-*,build/libcosmic,.fingerprint/libcosmic-*,build/libcosmic-*}
     mkdir -p "$3"
     echo "$sum" > "$3/.nsr-toolkit"
 fi
