@@ -1,0 +1,823 @@
+7zip-26.06-1.fc45.src.rpm	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+a52dec-0.7.4-54.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+aardvark-dns-2.1.0-1.fc45.src.rpm	Apache-2.0 AND MIT AND Zlib	https://src.fedoraproject.org/rpms/aardvark-dns
+abattis-cantarell-fonts-0.301-18.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/abattis-cantarell-fonts
+abseil-cpp-20260526.0-3.fc45.src.rpm	Apache-2.0 AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/abseil-cpp
+accountsservice-26.27.3-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+acl-2.4.0-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+acpid-2.0.34-18.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+adobe-mappings-cmap-20231115-6.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/adobe-mappings-cmap
+adobe-mappings-pdf-20190401-13.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/adobe-mappings-pdf
+adw-gtk3-theme-6.5-1.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+adwaita-fonts-51.0-1.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/adwaita-fonts
+adwaita-icon-theme-51.0-1.fc45.src.rpm	LGPL-3.0-only OR CC-BY-SA-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+adwaita-icon-theme-legacy-46.2-12.fc45.src.rpm	LGPL-3.0-only OR CC-BY-SA-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+alsa-lib-1.2.16.1-2.fc45.src.rpm	BSD-3-Clause / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+alsa-sof-firmware-2026.09.2-1.fc45.src.rpm	BSD-3-Clause AND Apache-2.0	https://src.fedoraproject.org/rpms/alsa-sof-firmware
+alsa-utils-1.2.16-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+antiword-0.38.2-2.fc45.src.rpm	GPL-1.0-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+aom-3.15.3-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/aom
+appstream-1.1.3-4.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+aribb24-1.0.3^20160216git5e9be27-6.fc45.src.rpm	LGPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+at-spi2-core-2.62.2-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+attr-2.6.0-2.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+audit-4.2.2-2.fc45.src.rpm	GPL-2.0-or-later / GPL-2.0-or-later AND LGPL-2.0-or-later / LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+authselect-1.8.0-1.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+avahi-0.9~rc2-9.fc45.src.rpm	LGPL-2.1-or-later AND LGPL-2.0-or-later AND BSD-2-Clause-Views AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+b43-fwcutter-021-1.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/b43-fwcutter
+b43-openfwwf-5.2-49.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+babeltrace2-2.1.2-10.fc45.src.rpm	MIT AND GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bash-5.3.15-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bash-completion-2.18-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bc-1.08.2-5.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bind-9.18.51^git20261102.973d8646-43.fc45.src.rpm	MPL-2.0 AND ISC AND MIT AND BSD-3-Clause AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bluez-5.88-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bootc-1.17.1-1.fc45.src.rpm	Apache-2.0 AND BSD-3-Clause AND MIT AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://src.fedoraproject.org/rpms/bootc
+braille-printer-app-2.0~b0^386eea385f-12.fc45.src.rpm	Apache-2.0 WITH LLVM-exception	https://src.fedoraproject.org/rpms/braille-printer-app
+brltty-6.9.1-10.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+brotli-1.2.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/brotli
+btrfs-progs-7.1-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+bubblewrap-0.13.1-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+buildah-1.46.1-1.fc45.src.rpm	Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+bzip2-1.0.8-24.fc45.src.rpm	BSD-4-Clause	https://src.fedoraproject.org/rpms/bzip2
+c-ares-1.34.9-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/c-ares
+c2esp-2.7-39.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+ca-certificates-2026.2.94_v10.0.405-1.fc45.src.rpm	MIT AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cairo-1.18.6-1.fc45.src.rpm	LGPL-2.1-only OR MPL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cairomm1.16-1.18.1-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+capstone-5.0.6-6.fc45.src.rpm	BSD-3-Clause AND BSD-4-Clause AND APSL-2.0 AND NCSA AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+catatonit-0.2.1-6.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+catdoc-0.95-31.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cdparanoia-10.2-51.fc45.src.rpm	LicenseRef-Callaway-LGPLv2	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+checkpolicy-3.11-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+chkconfig-1.33-6.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+chromaprint-1.6.1-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+chrony-4.9-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cifs-utils-7.9-2.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cjson-1.7.19-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/cjson
+cmake-4.3.0-7.fc45.src.rpm	BSD-3-Clause AND MIT-open-group AND Zlib AND Apache-2.0	https://src.fedoraproject.org/rpms/cmake
+codec2-1.2.0-10.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+color-filesystem-1-39.fc45.src.rpm	LicenseRef-Not-Copyrightable	https://src.fedoraproject.org/rpms/color-filesystem
+colord-1.4.8-5.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+composefs-1.0.8-7.fc45.src.rpm	LGPL-2.0-or-later AND Apache-2.0 / LGPL-2.1-or-later AND (GPL-2.0-only OR Apache-2.0)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+compsize-1.5^git20250123.d79eacf-16.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+conmon-2.2.1-2.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/conmon
+container-selinux-2.251.0-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+containers-common-0.70.0-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/containers-common
+coreutils-9.11-6.fc45.src.rpm	GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cosmic-comp-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0 OR MIT) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/cosmic-comp-1.12.0-2.fc45.src.rpm
+cosmic-config-fedora-0~git.20241103.1.d35e087-6.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cosmic-files-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0 OR MIT-0) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Unlicense) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR MIT) AND (CC0-1.0 OR MIT-0) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Zlib AND bzip2-1.0.6	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-greeter-1.12.0-1.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC-PDDC AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/cosmic-greeter-1.12.0-1.fc45.src.rpm
+cosmic-icon-theme-1.12.0-2.fc45.src.rpm	CC-BY-SA-4.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cosmic-osk-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0 AND Unlicense AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-player-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-randr-1.12.0-2.fc45.src.rpm	(Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND GPL-3.0-only AND MIT AND MPL-2.0 AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cosmic-screenshot-1.12.0-2.fc45.src.rpm	(Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT) AND (MIT OR Unlicense) AND MIT AND MPL-2.0 AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-settings-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Unlicense AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-settings-daemon-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR CC0-1.0 OR MIT-0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (CC0-1.0 OR MIT-0) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND GPL-3.0-or-later AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0 AND Zlib AND bzip2-1.0.6	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cosmic-store-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0) AND (Apache-2.0 OR ISC) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND CDLA-Permissive-2.0 AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-term-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0 OR MIT-0) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Unlicense) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR MIT) AND (CC0-1.0 OR MIT-0) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Unlicense AND Zlib AND bzip2-1.0.6	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cosmic-workspaces-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0 OR MIT) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0 AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+cpio-2.15-10.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cracklib-2.10.3-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+criu-4.3.1-1.fc45.src.rpm	GPL-2.0-only AND LGPL-2.1-only AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+crun-1.32-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+crypto-policies-20260713-2.gitc42da77.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cryptsetup-2.8.9-1.fc45.src.rpm	GPL-2.0-or-later WITH cryptsetup-OpenSSL-exception AND LGPL-2.1-or-later WITH cryptsetup-OpenSSL-exception	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+cups-2.4.21-3.fc45.src.rpm	Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause	https://src.fedoraproject.org/rpms/cups
+cups-browsed-2.1.1-9.fc45.src.rpm	Apache-2.0 WITH LLVM-exception	https://src.fedoraproject.org/rpms/cups-browsed
+cups-filters-2.0.1-18.fc45.src.rpm	Apache-2.0 WITH LLVM-exception	https://src.fedoraproject.org/rpms/cups-filters
+curl-8.21.0-13.fc45.src.rpm	curl	https://src.fedoraproject.org/rpms/curl
+cyrus-sasl-2.1.28-37.fc45.src.rpm	BSD-Attribution-HPND-disclaimer	https://src.fedoraproject.org/rpms/cyrus-sasl
+dav1d-1.5.5-1.fc45.src.rpm	BSD-2-Clause AND ISC	https://src.fedoraproject.org/rpms/dav1d
+dbus-1.16.6-1.fc45.src.rpm	(AFL-2.1 OR GPL-2.0-or-later) AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+dbus-broker-37-9.fc45.src.rpm	Apache-2.0 AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND (Apache-2.0 OR LGPL-2.1-or-later)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+dbus-python-1.5.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/dbus-python
+dconf-51.0-1.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+desktop-file-utils-0.28-8.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+device-mapper-multipath-0.14.3-2.fc45.src.rpm	GPL-2.0-only AND GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+device-mapper-persistent-data-1.3.5-1.fc45.src.rpm	GPL-3.0-only AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-3-Clause AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+diffutils-3.12-6.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+ding-libs-0.7.0-63.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+distribution-gpg-keys-1.125-1.fc45.src.rpm	CC0-1.0	https://src.fedoraproject.org/rpms/distribution-gpg-keys
+dmidecode-3.7-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+dnf5-5.4.10.0-1.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later / GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later / LGPL-2.1-or-later / LGPL-2.1-or-later AND GPL-2.0-or-later / LGPL-2.1-or-later AND LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+dns-root-data-2026260100-5.fc45.src.rpm	BSD-2-Clause and CC0-1.0	https://src.fedoraproject.org/rpms/dns-root-data
+dnsmasq-2.93-4.fc45.src.rpm	GPL-2.0-only OR GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+docbook-dtds-1.0-93.fc45.src.rpm	LicenseRef-docbook-dtds	https://src.fedoraproject.org/rpms/docbook-dtds
+docbook-style-xsl-1.79.2-29.fc45.src.rpm	LicenseRef-DMIT	https://src.fedoraproject.org/rpms/docbook-style-xsl
+dosfstools-4.2-19.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+dotconf-1.4.1-8.fc45.src.rpm	LGPL-2.1-only AND Apache-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+double-conversion-3.4.0-4.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/double-conversion
+dracut-111-5.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+duktape-2.7.0-12.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/duktape
+dymo-cups-drivers-1.4.0.5-27.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+e2fsprogs-1.47.4-2.fc45.src.rpm	GPL-2.0-only / GPL-2.0-only AND LGPL-2.0-only / MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+efi-rpm-macros-6-9.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+efibootmgr-18-13.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+efivar-39-13.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+elfutils-0.197-1.fc45.src.rpm	GPL-2.0-or-later OR LGPL-3.0-or-later / GPL-3.0-or-later AND (GPL-2.0-or-later OR LGPL-3.0-or-later)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+emacs-filesystem-30.2-3.fc45.src.rpm	CC0-1.0	https://src.fedoraproject.org/rpms/emacs-filesystem
+enchant2-2.8.22-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+espeak-ng-1.52.0-4.fc45.src.rpm	GPL-3.0-only AND GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND Unicode-DFS-2016 AND CC-BY-SA-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+ethtool-7.2-1.fc45.src.rpm	GPL-2.0-only AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+exempi-2.6.4-10.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/exempi
+exfatprogs-1.4.5-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+exiv2-0.28.9-1.fc45.src.rpm	GPL-2.0-or-later AND BSD-3-Clause AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+expat-2.11.0-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/expat
+f2fs-tools-1.16.0-11.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+faad2-2.11.4-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fastfetch-2.68.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/fastfetch
+fdk-aac-free-2.0.3-3.fc45.src.rpm	FDK-AAC	https://src.fedoraproject.org/rpms/fdk-aac-free
+fedora-release-45-14.src.rpm	MIT	https://src.fedoraproject.org/rpms/fedora-release
+fedora-repos-45-1.src.rpm	MIT	https://src.fedoraproject.org/rpms/fedora-repos
+ffmpeg-9.0.3-1.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fftw-3.3.10-18.fc45.src.rpm	GPL-2.0-or-later AND MIT AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+file-5.48-3.fc45.src.rpm	BSD-2-Clause-Darwin AND BSD-2-Clause	https://src.fedoraproject.org/rpms/file
+filesystem-3.18-59.fc45.src.rpm	LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/filesystem
+findutils-4.11.0-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fips-provider-1.5.3-2.fc45.src.rpm	Apache-2.0 AND (Apache-2.0 OR MIT) AND BSD-3-Clause AND GPL-3.0-or-later AND ISC AND MIT AND (MIT-0 OR Apache-2.0) AND (Unlicense OR MIT) AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+firefox-162.0.2-1.fc45.src.rpm	LicenseRef-Callaway-MPLv1.1 OR GPL-2.0-or-later OR LicenseRef-Callaway-LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+firewalld-2.5.2-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+flac-1.5.0-9.fc45.src.rpm	BSD-3-Clause AND GPL-2.0-or-later AND GFDL-1.3-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+flatpak-1.19.0^really1.18.6-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+flite-2.2-14.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/flite
+fmt-12.1.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/fmt
+fontconfig-2.18.4-1.fc45.src.rpm	HPND AND LicenseRef-Fedora-Public-Domain AND Unicode-DFS-2016	https://src.fedoraproject.org/rpms/fontconfig
+fonts-rpm-macros-5.0.0-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/fonts-rpm-macros
+fpaste-0.5.0.0-6.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fprintd-1.94.5-6.fc45.src.rpm	GPL-2.0-or-later / GPL-2.0-or-later AND GFDL-1.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+freeglut-3.8.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/freeglut
+freetype-2.14.3-3.fc45.src.rpm	(FTL OR GPL-2.0-or-later) AND BSD-3-Clause AND MIT AND MIT-Modern-Variant AND LicenseRef-Fedora-Public-Domain AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fribidi-1.0.18-1.fc45.src.rpm	LGPL-2.1-or-later AND Unicode-DFS-2016	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fstrm-0.6.1-15.fc45.src.rpm	MIT AND NTP	https://src.fedoraproject.org/rpms/fstrm
+fsverity-utils-1.7-4.fc45.src.rpm	LicenseRef-Callaway-BSD	https://src.fedoraproject.org/rpms/fsverity-utils
+fuse-overlayfs-1.17-1.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fuse3-3.18.3-1.fc45.src.rpm	GPL-1.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fwupd-2.1.10-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+fwupd-efi-1.9-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+game-music-emu-0.6.5-2.fc45.src.rpm	LicenseRef-Callaway-LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gamemode-1.8.2-5.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/gamemode
+gawk-5.4.1-1.fc45.src.rpm	GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gcc-16.2.1-3.fc45.src.rpm	GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gcr-4.4.1-1.fc45.src.rpm	LGPL-2.1-or-later AND FSFULLRWD AND (LGPL-3.0-or-later OR CC-BY-SA-3.0) AND (MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later) AND GCR-docs	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gd-2.3.3-22.fc45.src.rpm	GD	https://src.fedoraproject.org/rpms/gd
+gdbm-1.23-12.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gdk-pixbuf2-2.44.8-3.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gdouros-symbola-fonts-10.24-20.fc45.src.rpm	LicenseRef-Fedora-UltraPermissive	https://src.fedoraproject.org/rpms/gdouros-symbola-fonts
+generic-logos-18.0.0-29.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+geoclue2-2.8.2-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gettext-1.0-6.fc45.src.rpm	GPL-3.0-or-later / GPL-3.0-or-later and LGPL-2.0-or-later / GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later / LGPL-2.0-or-later and GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+ghostscript-10.07.1-5.fc45.src.rpm	AGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+giflib-6.1.3-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/giflib
+git-2.56.1-1.fc45.src.rpm	BSD-3-Clause AND GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+glib-networking-2.90.1-1.fc45.src.rpm	LGPL-2.1-or-later WITH cryptsetup-OpenSSL-exception	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+glib2-2.90.2-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+glibc-2.44-3.fc45.src.rpm	LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+glibmm2.68-2.90.0-1.fc45.src.rpm	LGPL-2.1-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+glycin-2.2.6-1.fc45.src.rpm	(MPL-2.0 OR LGPL-2.1-or-later) AND Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND CC0-1.0 AND GPL-3.0-or-later AND IJG AND ISC AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gmp-6.3.0-6.fc45.src.rpm	(LGPL-3.0-or-later OR GPL-2.0-or-later OR (LGPL-3.0-or-later AND GPL-2.0-or-later)) AND GFDL-1.3-invariants-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnome-disk-utility-46.1-9.fc45.src.rpm	GPL-2.0-or-later AND CC0-1.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+gnome-icon-theme-3.12.0-28.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnulib-l10n-20241231-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnupg2-2.4.9-18.fc45.src.rpm	CC0-1.0 AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND (BSD-3-Clause OR LGPL-3.0-or-later OR GPL-2.0-or-later) AND CC-BY-4.0 AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnustep-base-1.31.0-11.fc45.src.rpm	GPL-3.0-or-later AND LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnustep-make-2.9.3-5.fc45.src.rpm	GPL-3.0-or-later / LicenseRef-Not-Copyrightable	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gnutls-3.8.14-1.fc45.src.rpm	GPL-3.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gobject-introspection-1.86.0-11.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+google-droid-fonts-20200215-25.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/google-droid-fonts
+google-noto-fonts-20260601-3.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/google-noto-fonts
+google-noto-sans-cjk-vf-fonts-2.004-12.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/google-noto-sans-cjk-vf-fonts
+google-noto-serif-cjk-vf-fonts-2.003-5.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/google-noto-serif-cjk-vf-fonts
+gpgme-2.3.1-1.fc45.src.rpm	LGPL-2.1-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gpgmepp-2.0.0-2.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+graphene-1.10.8-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/graphene
+graphite2-1.3.14-22.fc45.src.rpm	LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+greetd-0.10.3-12.fc45.src.rpm	GPL-3.0-only AND Apache-2.0 AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND MIT AND Unlicense	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+grep-3.12-4.fc45.src.rpm	GPL-3.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+groff-1.24.1-2.fc45.src.rpm	GPL-3.0-or-later AND GFDL-1.3-or-later AND BSD-4-Clause-UC AND MIT AND X11 AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+grub2-2.12-84.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gsettings-desktop-schemas-51.0-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gsm-1.0.24-3.fc45.src.rpm	tu-berlin-2.0	https://src.fedoraproject.org/rpms/gsm
+gssdp-1.6.6-3.fc45.src.rpm	LGPL-2.1-or-later AND CC0-1.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gssproxy-0.9.2-13.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/gssproxy
+gstreamer1-1.28.10-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gstreamer1-plugin-libav-1.28.10-1.fc45.src.rpm	LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gstreamer1-plugins-bad-free-1.28.10-1.fc45.src.rpm	LGPL-2.1-or-later AND LGPL-2.0-or-later AND (MIT OR LGPL-2.1-or-later) AND MPL-1.1 AND BSD-2-Clause AND BSD-3-Clause AND BSD-2-Clause-Views AND (BSD-2-Clause AND DOC) AND MIT-Festival AND (LGPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain) AND (MPL-1.1 OR LGPL-2.0-or-later OR MIT) AND BSD-3-Clause WITH AdditionRef-Dart AND MIT AND GPL-2.0-only WITH Linux-syscall-note	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gstreamer1-plugins-base-1.28.10-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gstreamer1-plugins-good-1.28.10-2.fc45.src.rpm	CC0-1.0 AND GPL-2.0-only AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND xlock AND MIT AND BSD-3-Clause AND CC-BY-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gstreamer1-plugins-ugly-free-1.28.10-1.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later AND CC0-1.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gtk3-3.24.52-7.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gtk4-4.24.2-2.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later AND Apache-2.0 AND CC0-1.0 AND MIT AND MIT-open-group AND HPND-sell-variant AND GPL-2.0-or-later AND GPL-3.0-or-later AND OFL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gtkmm4.0-4.24.0-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gupnp-1.6.10-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gupnp-igd-1.6.0-15.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+gutenprint-5.3.5-10.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.0-or-later AND MIT AND GPL-3.0-or-later WITH Bison-exception-2.2	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gvfs-1.62.0-4.fc45.src.rpm	LGPL-2.0-or-later AND GPL-3.0-only AND MPL-2.0 AND BSD-3-Clause-Sun	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+gzip-1.14-4.fc45.src.rpm	GPL-3.0-or-later AND GFDL-1.3-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+harfbuzz-15.0.0-2.fc45.src.rpm	MIT-Modern-Variant	https://src.fedoraproject.org/rpms/harfbuzz
+hdparm-9.65-11.fc45.src.rpm	hdparm	https://src.fedoraproject.org/rpms/hdparm
+hfsplus-tools-540.1.linux3-38.fc45.src.rpm	APSL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+hicolor-icon-theme-0.18-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-1.tar
+highway-1.3.0-3.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/highway
+hiredis-1.2.0-10.fc45.src.rpm	LicenseRef-Callaway-BSD	https://src.fedoraproject.org/rpms/hiredis
+hostname-3.25-5.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+hplip-3.26.6-3.fc45.src.rpm	GPL-2.0-or-later AND MIT AND BSD-3-Clause-HP AND IJG AND GPL-2.0-only AND LGPL-2.1-or-later AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain AND python-ldap	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+hunspell-1.7.6-1.fc45.src.rpm	LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+hunspell-en-0.20260225-3.fc45.src.rpm	LGPL-2.1-or-later AND LGPL-2.1-only AND BSD-3-Clause-Modification	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+hwdata-0.414-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+hyperv-daemons-6.10-4.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+icu-78.3-9.fc45.src.rpm	Unicode-DFS-2016 AND BSD-2-Clause AND BSD-3-Clause AND NAIST-2003 AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/icu
+icu-tzdata-2026f-1.fc45.src.rpm	Unicode-DFS-2016	https://src.fedoraproject.org/rpms/icu-tzdata
+ilbc-3.0.4-21.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/ilbc
+ima-evm-utils-1.7-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ImageMagick-7.1.2.38-2.fc45.src.rpm	ImageMagick	https://src.fedoraproject.org/rpms/ImageMagick
+imath-3.1.12-9.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/imath
+inih-62-3.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/inih
+initscripts-10.27-3.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+intel-gmmlib-22.10.2-1.fc45.src.rpm	MIT AND BSD-3-Clause	https://src.fedoraproject.org/rpms/intel-gmmlib
+intel-lpmd-0.1.1-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+intel-media-driver-free-26.3.5-1.fc45.src.rpm	MIT and BSD	https://src.fedoraproject.org/rpms/intel-media-driver-free
+intel-mediasdk-23.2.2-12.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/intel-mediasdk
+intel-vpl-gpu-rt-26.3.4-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/intel-vpl-gpu-rt
+ipp-usb-0.9.34-3.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/ipp-usb
+iproute-7.0.0-2.fc45.src.rpm	GPL-2.0-or-later AND NIST-PD	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ipset-7.24-4.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+iptables-1.8.13-3.fc45.src.rpm	GPL-2.0-only AND Artistic-2.0 AND ISC	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+iptstate-2.3.0-2.fc45.src.rpm	zlib	https://src.fedoraproject.org/rpms/iptstate
+iputils-20250605-3.fc45.src.rpm	BSD-4-Clause-UC AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+iso-codes-4.20.1-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+iw-6.17-3.fc45.src.rpm	ISC AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/iw
+jansson-2.14-5.fc45.src.rpm	MIT AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/jansson
+jbig2dec-0.20-9.fc45.src.rpm	AGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+jbigkit-2.1-34.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+jemalloc-5.3.0-14.fc44.src.rpm	LicenseRef-Callaway-BSD	https://src.fedoraproject.org/rpms/jemalloc
+jomolhari-fonts-0.003-46.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/jomolhari-fonts
+jpegxl-0.11.2-3.fc45.src.rpm	BSD-3-Clause AND Apache-2.0 AND Zlib	https://src.fedoraproject.org/rpms/jpegxl
+jq-1.8.2-5.fc45.src.rpm	MIT AND ICU AND CC-BY-3.0	https://src.fedoraproject.org/rpms/jq
+json-c-0.18-9.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/json-c
+json-glib-1.10.8-11.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+jxrlib-1.4.9-1.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/jxrlib
+kasumi-2.5-51.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+kbd-2.10.0-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+kde-filesystem-5-8.fc45.src.rpm	LicenseRef-Not-Copyrightable	https://src.fedoraproject.org/rpms/kde-filesystem
+kernel-7.3.10-300.fc45.src.rpm	((GPL-2.0-only WITH Linux-syscall-note) OR CDDL-1.0) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-Clear AND CC0-1.0 AND GFDL-1.1-no-invariants-or-later AND GPL-1.0-or-later AND (GPL-1.0-or-later WITH Linux-syscall-note) AND GPL-2.0-only AND (GPL-2.0-only OR CDDL-1.0) AND (GPL-2.0-only OR GFDL-1.2-no-invariants-only) AND (GPL-2.0-only OR GFDL-1.2-no-invariants-or-later) AND (GPL-2.0-only WITH Linux-syscall-note) AND GPL-2.0-or-later AND (GPL-2.0-or-later OR CC-BY-4.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND ISC AND LGPL-2.0-or-later AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND LGPL-2.1-only AND (LGPL-2.1-only WITH Linux-syscall-note) AND LGPL-2.1-or-later AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND (Linux-OpenIB OR GPL-2.0-only) AND (Linux-OpenIB OR GPL-2.0-only OR BSD-2-Clause) AND Linux-man-pages-copyleft AND MIT AND (MPL-1.1 OR GPL-2.0-only) AND (X11 OR GPL-2.0-only) AND (X11 OR GPL-2.0-or-later) AND Zlib AND (copyleft-next-0.3.1 OR GPL-2.0-or-later)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/kernel-7.3.10-300.fc45.src.rpm
+keyutils-1.6.3-8.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+kmod-34.2-6.fc45.src.rpm	GPL-2.0-or-later AND GPL-3.0-or-later AND FSFUL AND FSFULLRWD AND LGPL-2.1-only AND LGPL-2.1-or-later AND X11	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+kmscon-10.1.3-3.fc45.src.rpm	MIT and OFL-1.1	https://src.fedoraproject.org/rpms/kmscon
+krb5-1.22.3-1.fc45.src.rpm	Brian-Gladman-2-Clause AND BSD-2-Clause AND (BSD-2-Clause OR GPL-2.0-or-later) AND BSD-2-Clause-first-lines AND BSD-3-Clause AND BSD-4-Clause AND CMU-Mach-nodoc AND FSFULLRWD AND HPND AND HPND-export2-US AND HPND-export-US AND HPND-export-US-acknowledgement AND HPND-export-US-modify AND ISC AND MIT AND MIT-CMU AND OLDAP-2.8 AND OpenVision	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+kyotocabinet-1.2.80-10.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lame-4.0-1.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+langpacks-4.3-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+langtable-0.0.72-1.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lcms2-2.16-8.fc45.src.rpm	MIT AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+leptonica-1.87.0-5.fc45.src.rpm	Leptonica	https://src.fedoraproject.org/rpms/leptonica
+less-710-2.fc45.src.rpm	(GPL-3.0-only OR BSD-2-Clause) AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libadwaita-1.10.0-2.fc45.src.rpm	LGPL-2.1-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libaio-0.3.111-24.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libao-1.2.0-32.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libarchive-3.8.9-2.fc45.src.rpm	BSD-2-Clause AND FSFULLR AND GPL-2.0-or-later WITH Libtool-exception AND BSD-3-Clause AND FSFUL	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libaribcaption-1.1.1-5.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libaribcaption
+libass-0.17.4-3.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/libass
+libassuan-2.5.7-6.fc45.src.rpm	GPL-3.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libasyncns-0.8-35.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libatasmart-0.19-33.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libavc1394-0.5.4-28.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libavif-1.3.0-7.fc45.src.rpm	BSD-2-Clause AND IJG AND Apache-2.0 AND BSD-3-Clause	https://src.fedoraproject.org/rpms/libavif
+libb2-0.98.1-16.fc45.src.rpm	CC0-1.0 OR Apache-1.0 OR Apache-2.0	https://src.fedoraproject.org/rpms/libb2
+libblockdev-3.6.0-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libbluray-1.4.0-5.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libbpf-1.7.0-2.fc45.src.rpm	LGPL-2.1-only OR BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libbs2b-3.1.0-38.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libbs2b
+libbsd-0.12.2-8.fc45.src.rpm	Beerware AND BSD-2-Clause AND BSD-3-Clause AND ISC AND libutil-David-Nugent AND MIT AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/libbsd
+libbytesize-2.12-5.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcaca-0.99-0.86.beta20.fc45.src.rpm	WTFPL	https://src.fedoraproject.org/rpms/libcaca
+libcamera-0.7.2-6.fc45.src.rpm	LGPL-2.1-or-later / LGPL-2.1-or-later AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcanberra-0.30-52.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcap-2.78-2.fc45.src.rpm	BSD-3-Clause OR GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcap-ng-1.0-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcbor-0.14.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libcbor
+libcdio-2.3.0-3.fc45.src.rpm	GPL-3.0-or-later AND BSD-2-Clause AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcdio-paranoia-10.2+2.0.2-8.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libchewing-0.13.1-4.fc45.src.rpm	(Apache-2.0 OR MIT) AND LGPL-2.1-or-later AND MIT AND (MIT OR Apache-2.0) AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcloudproviders-0.4.2-1.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcue-2.4.4-1.fc45.src.rpm	GPL-2.0-only AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libcupsfilters-2.2.1^20261125.c13d9e8-3.fc45.src.rpm	Apache-2.0 WITH LLVM-exception	https://src.fedoraproject.org/rpms/libcupsfilters
+libdaemon-0.14-34.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libdatrie-0.2.14-3.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libdbusmenu-16.04.0-32.fc45.src.rpm	(LGPL-3.0-only OR LGPL-2.1-only) AND GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libdc1394-2.2.7-10.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libdecor-0.2.5-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libdecor
+libdeflate-1.27-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libdeflate
+libdisplay-info-0.3.0-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libdisplay-info
+libdrm-2.4.134-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libdrm
+libdvdnav-7.0.0-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libdvdread-7.1.1-1.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later AND (GPL-2.0-only OR GPL-3.0-only) AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libebur128-1.2.6-16.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libebur128
+libeconf-0.7.9-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libeconf
+libedit-3.1-60.20260512cvs.fc45.src.rpm	BSD-3-Clause AND BSD-2-Clause AND ISC	https://src.fedoraproject.org/rpms/libedit
+libei-1.6.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libei
+libepoxy-1.5.10-13.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libepoxy
+liberation-fonts-2.1.5-16.fc45.src.rpm	OFL-1.1-RFN	https://src.fedoraproject.org/rpms/liberation-fonts
+libev-4.33-16.fc45.src.rpm	BSD-2-Clause OR GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libevdev-1.13.7-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libevdev
+libevent-2.1.13-1.fc45.src.rpm	BSD-3-Clause AND ISC AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/libevent
+libexif-0.6.26-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libffi-3.5.2-3.fc45.src.rpm	MIT AND CC-PDDC AND (GPL-3.0-or-later WITH Texinfo-exception)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libfido2-1.17.0-6.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/libfido2
+libfontenc-1.1.10-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libfontenc
+libfprint-1.94.100-1.fc45.src.rpm	LGPL-2.1-or-later AND NIST-PD	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libfyaml-0.8-10.fc45.src.rpm	MIT and GPL-2.0-only and BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgcrypt-1.12.2-2.fc45.src.rpm	BSD-3-Clause AND (BSD-3-Clause OR GPL-2.0-only) AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND MIT-Modern-Variant	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgexiv2-0.16.2-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libglvnd-1.7.0-10.fc45.src.rpm	MIT-feh AND MIT-Modern-Variant AND BSD-1-Clause AND BSD-3-Clause AND GPL-3.0-or-later WITH Autoconf-exception-macro	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgpg-error-1.61-2.fc45.src.rpm	LGPL-2.1-or-later AND (BSD-3-Clause OR LGPL-2.1-or-later) AND FSFULLR AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgphoto2-2.5.33-4.fc45.src.rpm	GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-3.0-or-later AND BSD-3-Clause AND IJG-short AND (MIT OR Unlicense)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgsf-1.14.61-2.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgtop2-2.41.5-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgudev-238-10.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgusb-0.4.9-6.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libgxps-0.3.2-13.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libhandy-1.8.3-16.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libhangul-0.2.0-6.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libheif-1.23.7-1.fc45.src.rpm	LGPL-3.0-or-later and MIT / MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libICE-1.1.2-5.fc45.src.rpm	MIT-open-group	https://src.fedoraproject.org/rpms/libICE
+libidn2-2.3.8-4.fc45.src.rpm	(GPL-2.0-or-later OR LGPL-3.0-or-later) AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libiec61883-1.2.0-53.fc45.src.rpm	LGPL-2.1-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libieee1284-0.2.11-50.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libijs-0.35-27.fc45.src.rpm	AGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libimobiledevice-1.4.0-7.fc45.src.rpm	LGPL-2.0-or-later AND MIT AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libimobiledevice-glue-1.3.2-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libinput-1.33.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libinput
+libjpeg-turbo-3.1.4.1-2.fc45.src.rpm	Zlib AND BSD-3-Clause AND MIT AND IJG	https://src.fedoraproject.org/rpms/libjpeg-turbo
+libkcapi-1.5.1-2.fc45.src.rpm	BSD-3-Clause OR GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libklvanc-1.6.0-5.fc45.src.rpm	LGPL-2.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libksba-1.8.0-3.fc45.src.rpm	GPL-3.0-or-later AND LGPL-2.1-or-later AND (LGPL-3.0-or-later OR GPL-2.0-or-later)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+liblc3-1.1.3-9.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/liblc3
+libldac-2.0.2.6-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/libldac
+liblerc-4.3.1-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/liblerc
+liblouis-3.33.0-9.fc45.src.rpm	LGPL-2.1-or-later / LGPL-2.1-or-later AND LGPL-2.0-or-later / LGPL-2.1-or-later AND LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+liblouisutdml-2.12.0-10.fc45.src.rpm	GPL-3.0-or-later / LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+liblqr-1-0.4.2-30.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmaxminddb-1.14.1-1.fc45.src.rpm	Apache-2.0 AND BSD-3-Clause	https://src.fedoraproject.org/rpms/libmaxminddb
+libmbim-1.32.0-4.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmd-1.3.0-1.fc45.src.rpm	BSD-2-Clause AND BSD-3-Clause AND ISC AND Beerware AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/libmd
+libmediainfo-26.05-2.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/libmediainfo
+libmnl-1.0.5-10.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmodplug-0.8.9.0-30.fc45.src.rpm	LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/libmodplug
+libmodulemd-2.15.4-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libmodulemd
+libmpeg2-0.5.1-34.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmspack-0.10.1-0.17.alpha.fc45.src.rpm	LGPL-2.1-only AND LicenseRef-Fedora-UltraPermissive AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmtp-1.1.22-4.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.1-only AND FSFULLR AND LicenseRef-Fedora-UltraPermissive	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libmysofa-1.3.5-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libmysofa
+libndp-1.9-6.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnet-1.3-8.fc45.src.rpm	BSD-2-Clause AND BSD-3-Clause	https://src.fedoraproject.org/rpms/libnet
+libnetfilter_conntrack-1.1.1-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnfnetlink-1.0.2-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnfs-6.0.2-9.fc45.src.rpm	LGPL-2.1-or-later AND BSD-2-Clause AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnftnl-1.3.1-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnice-0.1.23-3.fc45.src.rpm	LGPL-2.1-or-later OR MPL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnl3-3.12.0-4.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnma-1.10.6-12.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnotify-0.8.9-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnsl2-2.0.1-6.fc45.src.rpm	BSD-3-Clause AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libnvme-1.16.2-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libogg-1.3.6-4.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libogg
+libopenmpt-0.8.11-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libopenmpt
+libosinfo-1.12.0-12.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libpaper-2.1.1-11.fc45.src.rpm	LGPL-2.1-or-later AND LicenseRef-Fedora-Public-Domain AND GPL-3.0-or-later AND LGPL-2.0-or-later AND FSFAP	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libpcap-1.11.1-1.fc45.src.rpm	ISC AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC	https://src.fedoraproject.org/rpms/libpcap
+libpciaccess-0.16-18.fc45.src.rpm	HPND AND MIT	https://src.fedoraproject.org/rpms/libpciaccess
+libpfm-4.14.1-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libpfm
+libpipeline-1.5.8-5.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libplacebo-7.360.1-4.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libplist-2.7.0-4.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libpng-1.6.59-1.fc45.src.rpm	zlib	https://src.fedoraproject.org/rpms/libpng
+libppd-2.1.1-6.fc45.src.rpm	Apache-2.0 WITH LLVM-exception	https://src.fedoraproject.org/rpms/libppd
+libproxy-0.5.12-3.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libpsl-0.23.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libpsl
+libpwquality-1.4.5-18.fc45.src.rpm	BSD-3-Clause OR GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libqalculate-5.11.0-3.fc45.src.rpm	GPL-2.0-or-later and LicenseRef-Fedora-Public-Domain and GFDL-1.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libqmi-1.36.0-4.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libqrtr-glib-1.2.2-10.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+librabbitmq-0.18.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/librabbitmq
+libraqm-0.10.1-5.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libraqm
+LibRaw-0.22.3-1.fc45.src.rpm	BSD-3-Clause and (CDDL-1.0 or LGPL-2.1-only)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libraw1394-2.1.2-39.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+librepo-1.22.1-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libreport-2.17.15-14.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+librist-0.2.11-2.fc45.src.rpm	BSD-2-Clause and ISC	https://src.fedoraproject.org/rpms/librist
+librsvg2-2.63.4-1.fc45.src.rpm	LGPL-2.1-or-later AND Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR Apache-2.0) AND (MIT OR Apache-2.0 OR Zlib) AND (Unlicense OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsamplerate-0.2.2-13.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/libsamplerate
+libseccomp-2.6.1-3.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsecret-0.21.8.2-2.fc45.src.rpm	LGPL-2.1-or-later AND Apache-2.0 AND (GPL-2.0-or-later OR TGPPL-1.0) AND LicenseRef-Fedora-Public-Domain AND GCR-docs	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libselinux-3.11-5.fc45.src.rpm	LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/libselinux
+libsemanage-3.11-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsepol-3.11-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libshout-2.4.6-12.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsigc++30-3.8.1-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libSM-1.2.5-5.fc45.src.rpm	MIT AND MIT-open-group	https://src.fedoraproject.org/rpms/libSM
+libsndfile-1.2.2-12.fc45.src.rpm	LGPL-2.1-or-later AND GPL-2.0-or-later AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsodium-1.0.22-2.fc45.src.rpm	ISC AND BSD-2-Clause AND CC0-1.0	https://src.fedoraproject.org/rpms/libsodium
+libsolv-0.7.41-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libsolv
+libsoup3-3.8.2-2.fc45.src.rpm	LGPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libsrtp-2.8.0-3.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libsrtp
+libssh-0.12.2-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtalloc-2.5.0-2.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtasn1-4.21.0-2.fc45.src.rpm	GPL-3.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtdb-1.4.15-4.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtevent-0.17.4-3.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libthai-0.1.30-3.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtheora-1.1.1-42.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libtheora
+libtiff-4.7.2-3.fc45.src.rpm	libtiff	https://src.fedoraproject.org/rpms/libtiff
+libtirpc-1.3.8-0.rc1.fc45.src.rpm	SISSL AND BSD-3-Clause	https://src.fedoraproject.org/rpms/libtirpc
+libtommath-1.3.1~rc1-8.fc45.src.rpm	Unlicense	https://src.fedoraproject.org/rpms/libtommath
+libtool-2.5.4-11.fc45.src.rpm	LGPL-2.0-or-later WITH Libtool-exception	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtraceevent-1.8.4-6.fc45.src.rpm	LGPL-2.1-only AND LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libtsm-4.8.1-1.fc45.src.rpm	MIT AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libudfread-1.2.0-4.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libultrahdr-1.4.0^20251202git8cbc983-2.fc45.src.rpm	Apache-2.0 AND BSD-3-Clause	https://src.fedoraproject.org/rpms/libultrahdr
+libunibreak-6.1-5.fc45.src.rpm	Zlib	https://src.fedoraproject.org/rpms/libunibreak
+libunistring-1.1-12.fc45.src.rpm	GPL-2.0-or-later OR LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libunwind-1.8.3-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libunwind
+liburing-2.15-1.fc45.src.rpm	(GPL-2.0-only WITH Linux-syscall-note OR MIT) AND (LGPL-2.0-or-later OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libusb1-1.0.30-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libusbmuxd-2.1.1-2.fc45.src.rpm	LGPL-2.0-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libutempter-1.2.1-21.fc45.src.rpm	LGPL-2.1-or-later AND LGPL-2.1-only AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libuv-1.52.1-2.fc45.src.rpm	MIT AND CC-BY-4.0 AND ISC AND BSD-2-Clause	https://src.fedoraproject.org/rpms/libuv
+libva-2.24.1-2.fc45.src.rpm	MIT AND HPND-sell-variant AND ICU	https://src.fedoraproject.org/rpms/libva
+libvdpau-1.5-12.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libvdpau
+libverto-0.3.2-13.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libverto
+libvisual-0.4.2-4.fc44.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libvorbis-1.3.7-21.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libvorbis
+libvpl-2.17.0-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libvpl
+libvpx-1.17.0-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libvpx
+libwacom-2.20.1-1.fc45.src.rpm	HPND	https://src.fedoraproject.org/rpms/libwacom
+libwebp-1.6.0-4.fc45.src.rpm	Apache-2.0 AND BSD-3-Clause WITH Google-Patent-WebM AND BSD-3-Clause AND FSFULLRWD	https://src.fedoraproject.org/rpms/libwebp
+libwmf-0.2.17-1.fc45.src.rpm	LGPL-2.1-or-later AND GPL-2.0-or-later AND GPL-1.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libwnck3-43.3-8.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libX11-1.8.13-3.fc45.src.rpm	MIT AND X11	https://src.fedoraproject.org/rpms/libX11
+libXau-1.0.12-5.fc45.src.rpm	MIT-open-group	https://src.fedoraproject.org/rpms/libXau
+libxcb-1.17.0-8.fc45.src.rpm	X11	https://src.fedoraproject.org/rpms/libxcb
+libXcomposite-0.4.6-8.fc45.src.rpm	MIT AND HPND-sell-variant	https://src.fedoraproject.org/rpms/libXcomposite
+libxcrypt-4.5.2-4.fc45.src.rpm	LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND BSD-2-Clause-FreeBSD AND 0BSD AND CC0-1.0 AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libXcursor-1.2.3-5.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libXcursor
+libxcvt-0.1.2-12.fc45.src.rpm	MIT AND HPND-sell-variant	https://src.fedoraproject.org/rpms/libxcvt
+libXdamage-1.1.6-8.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libXdamage
+libXdmcp-1.1.5-6.fc45.src.rpm	MIT-open-group	https://src.fedoraproject.org/rpms/libXdmcp
+libXext-1.3.6-6.fc45.src.rpm	MIT-open-group AND X11 AND HPND AND HPND-sell-variant AND SMLNJ AND MIT AND ISC AND HPND-doc AND HPND-doc-sell	https://src.fedoraproject.org/rpms/libXext
+libXfixes-6.0.1-8.fc45.src.rpm	MIT AND HPND-sell-variant	https://src.fedoraproject.org/rpms/libXfixes
+libXfont2-2.0.10-1.fc45.src.rpm	BSD-2-Clause AND BSD-4-Clause-UC AND HPND-sell-variant AND MIT-open-group AND SMLNJ AND X11	https://src.fedoraproject.org/rpms/libXfont2
+libXft-2.3.8-11.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libXft
+libXi-1.8.4-1.fc45.src.rpm	MIT-open-group AND SMLNJ AND MIT	https://src.fedoraproject.org/rpms/libXi
+libXinerama-1.1.5-11.fc45.src.rpm	MIT AND MIT-open-group AND X11	https://src.fedoraproject.org/rpms/libXinerama
+libxkbcommon-1.13.1-4.fc45.src.rpm	MIT AND X11 AND MIT-CMU	https://src.fedoraproject.org/rpms/libxkbcommon
+libxkbfile-1.1.3-6.fc45.src.rpm	MIT-open-group AND HPND AND SMLNJ	https://src.fedoraproject.org/rpms/libxkbfile
+libxml2-2.15.4-1.fc45.src.rpm	MIT AND ISC-Veillard AND W3C	https://src.fedoraproject.org/rpms/libxml2
+libxmlb-0.3.30-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+libXpm-3.5.19-4.fc45.src.rpm	MIT AND X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/libXpm
+libXrandr-1.5.4-8.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libXrandr
+libXrender-0.9.12-5.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libXrender
+libXres-1.2.2-8.fc45.src.rpm	X11	https://src.fedoraproject.org/rpms/libXres
+libxshmfence-1.3.2-9.fc45.src.rpm	HPND-sell-variant	https://src.fedoraproject.org/rpms/libxshmfence
+libxslt-1.1.43-10.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libxslt
+libXt-1.3.1-5.fc45.src.rpm	MIT AND HPND-sell-variant AND SMLNJ AND MIT-open-group AND X11	https://src.fedoraproject.org/rpms/libXt
+libXtst-1.2.5-5.fc45.src.rpm	MIT-open-group AND HPND-sell-variant AND X11 AND HPND-doc AND HPND-doc-sell	https://src.fedoraproject.org/rpms/libXtst
+libXv-1.0.13-5.fc45.src.rpm	SMLNJ AND HPND-sell-variant	https://src.fedoraproject.org/rpms/libXv
+libXxf86vm-1.1.6-5.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/libXxf86vm
+libyaml-0.2.5-19.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/libyaml
+libyuv-0-0.63.20260213git6067afd.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libyuv
+libzen-0.4.41-11.fc45.src.rpm	Zlib	https://src.fedoraproject.org/rpms/libzen
+libzip-1.12.1-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/libzip
+lilv-0.28.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/lilv
+linux-firmware-20261124-1.fc45.src.rpm	GPL-1.0-or-later AND GPL-2.0-or-later AND MIT AND LicenseRef-Fedora-Firmware / LicenseRef-Fedora-Firmware	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+llvm-23.1.8-2.fc45.src.rpm	Apache-2.0 WITH LLVM-exception OR NCSA	https://src.fedoraproject.org/rpms/llvm
+lm_sensors-3.6.0-25.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lmdb-0.9.34-3.fc45.src.rpm	OLDAP-2.8	https://src.fedoraproject.org/rpms/lmdb
+localsearch-3.12.0-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+lockdev-1.0.4-0.55.20111007git.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+logrotate-3.22.0-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lpcnetfreedv-0.5-11.fc45.src.rpm	LicenseRef-Callaway-BSD	https://src.fedoraproject.org/rpms/lpcnetfreedv
+lrzsz-0.12.20-77.fc45.src.rpm	GPL-2.0-or-later AND GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lsof-4.99.6-2.fc45.src.rpm	lsof	https://src.fedoraproject.org/rpms/lsof
+lttng-ust-2.15.1-4.fc45.src.rpm	LGPL-2.1-only AND MIT AND GPL-2.0-only AND BSD-3-Clause AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lua-5.5.1-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/lua
+lvm2-2.03.43-2.fc45.src.rpm	GPL-2.0-only / LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lz4-1.10.0-5.fc45.src.rpm	GPL-2.0-or-later AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+lzo-2.10-17.fc45.src.rpm	gpl-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+m17n-db-1.8.20-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+m17n-lib-1.8.7-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+madan-fonts-2.000-44.fc45.src.rpm	GPL-1.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mailcap-2.1.54-11.fc45.src.rpm	LicenseRef-Fedora-Public-Domain AND MIT AND metamail	https://src.fedoraproject.org/rpms/mailcap
+malcontent-0.14.0-8.fc45.src.rpm	LGPL-2.1-only AND CC-BY-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+man-db-2.13.1-4.fc45.src.rpm	GPL-2.0-or-later AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+man-pages-6.13-6.fc45.src.rpm	BSD-2-Clause AND BSD-3-Clause AND BSD-4.3TAHOE AND BSD-4-Clause-UC AND GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain AND LicenseRef-Fedora-UltraPermissive AND Linux-man-pages-1-para AND Linux-man-pages-copyleft AND Linux-man-pages-copyleft-2-para AND Linux-man-pages-copyleft-var AND MIT AND Spencer-94	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mcelog-214-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mdadm-4.6-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+media-player-info-23-21.fc45.src.rpm	LicenseRef-Callaway-BSD	https://src.fedoraproject.org/rpms/media-player-info
+memstrack-0.2.5-9.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mesa-26.3.2-2.fc45.src.rpm	MIT AND BSD-3-Clause AND SGI-B-2.0	https://src.fedoraproject.org/rpms/mesa
+mesa-demos-9.0.0-12.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/mesa-demos
+mesa-libGLU-9.0.3-9.fc45.src.rpm	X11	https://src.fedoraproject.org/rpms/mesa-libGLU
+microcode_ctl-2.1-76.fc45.src.rpm	GPL-2.0-or-later AND LicenseRef-Fedora-Firmware	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mobile-broadband-provider-info-20240407-7.fc45.src.rpm	CC-PDDC	https://src.fedoraproject.org/rpms/mobile-broadband-provider-info
+ModemManager-1.24.2-5.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mokutil-0.7.2-7.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mozilla-filesystem-1.9-39.fc45.src.rpm	MPL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mpage-2.5.7-25.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mpdecimal-4.0.1-4.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/mpdecimal
+mpfr-4.2.2-4.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mpg123-1.33.6-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+mtdev-1.1.6-13.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/mtdev
+mtr-0.96-2.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nano-9.2-1.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ncurses-6.6-3.fc45.src.rpm	MIT-open-group	https://src.fedoraproject.org/rpms/ncurses
+net-snmp-5.9.5.2-12.fc45.src.rpm	MIT-CMU AND BSD-3-Clause AND MIT	https://src.fedoraproject.org/rpms/net-snmp
+netavark-2.1.0-1.fc45.src.rpm	Apache-2.0 AND BSD-3-Clause AND MIT	https://src.fedoraproject.org/rpms/netavark
+nettle-4.0-5.fc45.src.rpm	LGPL-3.0-or-later OR GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nettle3.10-3.10.1-7.fc45.src.rpm	(LGPL-3.0-or-later OR GPL-2.0-or-later) AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+network-manager-applet-1.36.0-8.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+NetworkManager-1.58.1-4.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nfs-utils-2.9.2-1.rc1.fc45.1.src.rpm	BSD-3-Clause / GPL-2.0-only AND GPL-2.0-or-later AND BSD-3-Clause AND BSD-2-Clause AND (HPND-export-US-modify AND HPND-sell-variant) AND (GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nftables-1.1.6-4.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nghttp2-1.69.0-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/nghttp2
+nghttp3-1.19.0-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/nghttp3
+ngtcp2-1.22.1-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/ngtcp2
+nilfs-utils-2.2.11-9.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+noopenh264-2.6.0-5.fc45.src.rpm	BSD-2-Clause and LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+npth-1.8-5.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nss-3.135.0-1.fc45.src.rpm	MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nss-altfiles-2.23.0-10.fc45.src.rpm	LGPL-2.1-or-later and MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nss-mdns-0.15.1-29.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ntfs-3g-2026.2.25-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+ntfs-3g-system-compression-1.1-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+numactl-2.0.19-5.fc45.src.rpm	LGPL-2.1-only and GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+nvme-cli-2.16-6.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+oniguruma-6.9.10-5.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/oniguruma
+oo7-0.7.3-4.fc45.src.rpm	MIT AND Apache-2.0 AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://src.fedoraproject.org/rpms/oo7
+open-sans-fonts-1.10-26.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/open-sans-fonts
+openal-soft-1.24.2-10.fc45.src.rpm	LGPL-2.0-or-later AND BSD-3-Clause AND GPL-2.0-or-later AND Apache-2.0 AND (LGPL-2.0-or-later AND BSD-3-Clause) AND (MIT WITH fmt-exception) AND NCL AND MIT AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+openapv-1.1.3.0-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/openapv
+opencore-amr-0.1.6-11.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/opencore-amr
+openexr-3.4.13-2.fc45.src.rpm	BSD-3-Clause WITH AdditionRef-OpenEXR-Additional-IP-Rights-Grant OR Apache-2.0	https://src.fedoraproject.org/rpms/openexr
+openjpeg-2.5.4-5.fc45.src.rpm	BSD-2-Clause AND MIT	https://src.fedoraproject.org/rpms/openjpeg
+openjph-0.31.0-1.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/openjph
+openldap-2.6.16-1.fc45.src.rpm	OLDAP-2.8	https://src.fedoraproject.org/rpms/openldap
+openpace-1.1.4-4.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+openpgm-5.3.128-7.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+opensc-0.27.1-12.fc45.src.rpm	LGPL-2.1-or-later AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+openssh-10.6p1-1.fc45.src.rpm	BSD-3-Clause AND BSD-2-Clause AND ISC AND SSH-OpenSSH AND ssh-keyscan AND snprintf AND LicenseRef-Fedora-Public-Domain AND X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/openssh
+openssl-4.0.4-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/openssl
+opus-1.6-3.fc45.src.rpm	BSD-3-Clause AND BSD-2-Clause	https://src.fedoraproject.org/rpms/opus
+orc-0.4.41-4.fc45.src.rpm	BSD-2-Clause AND BSD-3-Clause	https://src.fedoraproject.org/rpms/orc
+orca-51.2-1.fc45.src.rpm	LGPL-2.1-or-later AND CC-BY-SA-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+os-prober-1.81-13.fc45.src.rpm	GPL-2.0-or-later AND GPL-1.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+osinfo-db-20251212-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+osinfo-db-tools-1.12.0-10.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ostree-2026.4-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+p11-kit-0.26.6-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/p11-kit
+paktype-naskh-basic-fonts-7.0-5.20231228.fc45.src.rpm	GPL-2.0-only WITH Font-exception-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pam-1.7.2-4.fc45.src.rpm	BSD-3-Clause AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pam_afs_session-2.6-26.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/pam_afs_session
+pango-1.58.3-1.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pangomm2.48-2.56.2-3.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+paps-0.8.0-20.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+passim-0.1.13-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+passt-0^20261204.ga39d958-1.fc45.src.rpm	GPL-2.0-or-later AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+passwdqc-2.0.3-10.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/passwdqc
+pcaudiolib-1.1-20.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pciutils-3.15.0-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pcre2-10.49-1.fc45.src.rpm	BSD-3-Clause AND FSFULLR AND X11 AND GPL-2.0-or-later AND FSFAP AND FSFUL AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pcsc-lite-2.5.5-1.fc45.src.rpm	BSD-3-Clause AND BSD-2-Clause AND GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pcsc-lite-ccid-1.8.4-1.fc45.src.rpm	BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pdfio-1.6.5-1.fc45.src.rpm	Apache-2.0 WITH LLVM-exception AND Zlib AND GPL-2.0-or-later AND MIT-CMU AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+phodav-3.0-15.fc45.src.rpm	LicenseRef-Callaway-LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pinentry-1.3.3-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pinfo-0.6.13-11.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pipewire-1.6.12-1.fc45.src.rpm	MIT / MIT AND GPL-2.0-or-later AND BSD-2-Clause AND LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pixman-0.46.2-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/pixman
+pkcs11-provider-1.3.0-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/pkcs11-provider
+pkgconf-2.5.1-2.fc45.src.rpm	GPL-2.0-or-later WITH Autoconf-exception-generic / ISC AND BSD-4-Clause AND BSD-2-Clause AND pkgconf AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+playerctl-2.4.1-13.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+plymouth-26.134.222-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+podman-6.2.1-1.fc45.src.rpm	Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+policycoreutils-3.11-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+polkit-127-5.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pop-icon-theme-3.5.0-6.fc45.src.rpm	CC-BY-SA-4.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+poppler-26.08.0-2.fc45.src.rpm	(GPL-2.0-only OR GPL-3.0-only) AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+poppler-data-0.4.11-12.fc45.src.rpm	(GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+popt-1.19-11.fc45.src.rpm	MIT AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/popt
+portaudio-19.7.0-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/portaudio
+power-profiles-daemon-0.30-4.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+ppp-2.5.3-4.fc45.src.rpm	bsd-3-clause AND zlib AND licenseref-fedora-public-domain AND bsd-attribution-hpnd-disclaimer AND bsd-4.3tahoe AND bsd-4-clause-uc AND apache-2.0 AND lgpl-2.0-or-later AND (gpl-2.0-or-later OR bsd-2-clause OR bsd-3-clause OR bsd-4-clause) AND gpl-2.0-or-later AND xlock AND gpl-1.0-or-later AND mackerras-3-clause-acknowledgment AND mackerras-3-clause AND hpnd-fenneberg-Livingston AND sun-ppp AND hpnd-inria-imag AND sun-ppp-2000	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+printer-driver-brlaser-6.2.8-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+procps-ng-4.0.6-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+protobuf3-c-1.5.2-52.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/protobuf3-c
+psmisc-23.7-9.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+ptouch-driver-1.7.1-5.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+publicsuffix-list-20261213-1.fc45.src.rpm	MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pulseaudio-17.0-11.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+pyatspi-2.58.2-6.fc45.src.rpm	LGPL-2.0-or-later AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+pyaudio-0.2.13-14.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/pyaudio
+pycairo-1.28.0-8.fc45.src.rpm	LGPL-2.1-only OR MPL-1.1	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+pygobject3-3.58.1-6.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-anyio-4.16.0-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-anyio
+python-certifi-2026.01.04-3.fc45.src.rpm	MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-charset-normalizer-3.4.9-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-charset-normalizer
+python-click-8.4.2-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-click
+python-cups-2.0.4-12.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+python-dasbus-1.7-16.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-dateutil-2.9.0.post0-15.fc45.src.rpm	(Apache-2.0 AND BSD-3-Clause) OR BSD-3-Clause	https://src.fedoraproject.org/rpms/python-dateutil
+python-distro-1.9.0-13.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/python-distro
+python-enchant-3.3.0-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-h11-0.16.0-8.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-h11
+python-html2text-2025.4.15-8.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-httpcore-1.0.9-9.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-httpcore
+python-httpx-0.28.1-14.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-httpx
+python-idna-3.18-2.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-idna
+python-jmespath-1.0.1-16.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-jmespath
+python-linux-procfs-0.7.4-6.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-2.tar
+python-olefile-0.47-15.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/python-olefile
+python-packaging-26.2-4.fc45.src.rpm	BSD-2-Clause OR Apache-2.0	https://src.fedoraproject.org/rpms/python-packaging
+python-pexpect-4.9.0-19.fc45.src.rpm	ISC AND BSD-3-Clause	https://src.fedoraproject.org/rpms/python-pexpect
+python-pillow-12.3.0-8.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-pillow
+python-pip-26.1.2-5.fc45.src.rpm	MIT AND Python-2.0.1 AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MPL-2.0 AND (Apache-2.0 OR BSD-2-Clause)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-psutil-7.2.2-10.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-psutil
+python-ptyprocess-0.7.0-17.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/python-ptyprocess
+python-pyinotify-0.9.6-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-pyinotify
+python-pysocks-1.7.1-35.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/python-pysocks
+python-pyudev-0.24.4-5.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+python-rapidfuzz-3.14.5-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-rapidfuzz
+python-regex-2026.9.10-1.fc45.src.rpm	LicenseRef-Callaway-Python AND CNRI-Python	https://src.fedoraproject.org/rpms/python-regex
+python-requests-2.34.2-2.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/python-requests
+python-six-1.17.0-10.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-six
+python-urllib3-2.8.1-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/python-urllib3
+python3.15-3.15.3-1.fc45.src.rpm	Python-2.0.1 / Python-2.0.1 AND MIT AND BSD-3-Clause AND MIT-CMU AND HPND-SMC AND BSD-2-Clause AND dtoa AND Apache-2.0 AND ISC AND Unicode-3.0	https://src.fedoraproject.org/rpms/python3.15
+pyxdg-0.28-4.fc45.src.rpm	LGPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+PyYAML-6.0.3-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/PyYAML
+qemu-11.1.3-1.fc45.src.rpm	Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND FSFAP AND GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND MIT AND LicenseRef-Fedora-Public-Domain AND CC-BY-3.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+qrencode-4.1.1-13.fc45.src.rpm	LicenseRef-Callaway-LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+quota-4.11-4.fc45.src.rpm	GPL-2.0-only AND GPL-2.0-or-later / LGPL-2.1-or-later AND GPL-2.0-only AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rdma-core-64.0-3.fc45.src.rpm	GPL-2.0-only OR BSD-2-Clause AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+readline-8.3-6.fc45.src.rpm	GPL-3.0-or-later AND GPL-2.0-or-later AND GFDL-1.3-no-invariants-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+realmd-0.17.1-21.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+redhat-systemd-presets-102-4.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/redhat-systemd-presets
+rit-meera-new-fonts-1.6.2-6.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/rit-meera-new-fonts
+rit-rachana-fonts-1.5.2-6.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/rit-rachana-fonts
+rootfiles-9.0-8.fc45.src.rpm	LicenseRef-Not-Copyrightable	https://src.fedoraproject.org/rpms/rootfiles
+rpcbind-1.3.1-0.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/rpcbind
+rpm-6.1.0-1.fc45.src.rpm	GPL-2.0-or-later / GPL-2.0-or-later OR LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rpm-ostree-2026.3-2.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rsms-inter-fonts-4.1-4.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/rsms-inter-fonts
+rsync-3.5.2-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rtkit-0.14-2.fc45.src.rpm	GPL-3.0-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rubberband-4.0.0-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rust-bootupd-0.4.1-1.fc45.src.rpm	Apache-2.0 AND (Apache-2.0 WITH LLVM-exception) AND BSD-3-Clause AND MIT AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://src.fedoraproject.org/rpms/rust-bootupd
+rust-dolby_vision-3.3.2-4.fc45.src.rpm	MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)	https://src.fedoraproject.org/rpms/rust-dolby_vision
+rust-fd-find-10.5.2-1.fc45.src.rpm	(MIT OR Apache-2.0) AND MIT AND Unicode-DFS-2016 AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://src.fedoraproject.org/rpms/rust-fd-find
+rust-gst-plugin-dav1d-0.15.4-1.fc45.src.rpm	MIT AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://src.fedoraproject.org/rpms/rust-gst-plugin-dav1d
+rust-imagequant-sys-4.1.0-3.fc45.src.rpm	Apache-2.0 AND GPL-3.0-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rust-podman-sequoia-0.3.2-4.fc45.src.rpm	((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND BSL-1.0 AND LGPL-2.0-or-later AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rust-prefixdevname-0.2.0-9.fc45.src.rpm	MIT AND (MIT OR Apache-2.0) AND (Unlicense OR MIT) AND Unicode-DFS-2016	https://src.fedoraproject.org/rpms/rust-prefixdevname
+rust-rav1e-0.8.1-4.fc45.src.rpm	BSD-2-Clause AND ISC AND MIT AND LicenseRef-BSD-2-Clause-WITH-AdditionRef-AOMPL-1.0 AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+rust-rpm-sequoia-1.10.3-2.fc45.src.rpm	LGPL-2.0-or-later AND Apache-2.0 AND BSD-3-Clause AND BSL-1.0 AND MIT AND Unicode-3.0 AND Unicode-DFS-2016 AND (Apache-2.0 OR MIT) AND (Unlicense OR MIT)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+samba-4.25.3-1.fc45.src.rpm	GPL-3.0-or-later AND LGPL-3.0-or-later / LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sane-airscan-0.99.38-1.fc45.src.rpm	GPL-2.0-or-later WITH SANE-exception AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sane-backends-1.4.0-9.fc45.src.rpm	GPL-2.0-or-later WITH SANE-exception AND GPL-2.0-or-later AND GPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND LicenseRef-Fedora-Public-Domain AND IJG AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sbc-2.2-1.fc45.src.rpm	GPL-2.0-only AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sdbus-cpp-2.3.1-3.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sdl2-compat-2.32.76-1.fc45.src.rpm	Zlib	https://src.fedoraproject.org/rpms/sdl2-compat
+SDL3-3.4.22-1.fc45.src.rpm	Zlib AND MIT AND Apache-2.0 AND Unlicense AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/SDL3
+seatd-0.9.3-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/seatd
+sed-4.10-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+selinux-policy-45.34-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-older-versions.tar
+serd-0.32.10-2.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/serd
+setools-4.7.1-1.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+setup-2.15.1-2.fc45.src.rpm	LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/setup
+setxkbmap-1.3.5-7.fc45.src.rpm	HPND	https://src.fedoraproject.org/rpms/setxkbmap
+sgml-common-0.6.3-70.fc45.src.rpm	GPL-1.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+shaderc-2026.4-2.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/shaderc
+shadow-utils-4.20.5-1.fc45.src.rpm	BSD-3-Clause AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+shared-mime-info-2.5.1-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+shell-color-prompt-0.7.1-4.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+shim-16.1-7.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/shim
+sil-padauk-fonts-3.003-22.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/sil-padauk-fonts
+skopeo-1.25.1-2.fc45.src.rpm	Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+slang-2.3.3-10.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+snappy-1.2.2-6.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/snappy
+snowball-3.2.1-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/snowball
+sord-0.16.22-2.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/sord
+sos-4.12.2-1.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sound-theme-freedesktop-0.8-34.fc45.src.rpm	GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.0-or-later AND CC-BY-SA-3.0 AND CC-BY-3.0 AND CC-BY-4.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+soundtouch-2.4.0-4.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+soxr-0.1.3-22.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+spandsp-0.0.6-23.fc45.src.rpm	LGPL-2.1-only AND GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+speech-dispatcher-0.12.1-9.fc45.src.rpm	GPL-2.0-or-later / GPL-2.0-or-later AND LGPL-2.1-only OR LGPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+speex-1.2.0-22.fc45.src.rpm	BSD-3-clause AND TU-Berlin-1.0	https://src.fedoraproject.org/rpms/speex
+spice-vdagent-0.23.0-3.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+spirv-tools-2026.4-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/spirv-tools
+splix-2.0.1-10.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sqlite-3.54.1-2.fc45.src.rpm	blessing	https://src.fedoraproject.org/rpms/sqlite
+sratom-0.6.22-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/sratom
+srt-1.5.7-1.fc45.src.rpm	MPL-2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+sssd-2.13.2-2.fc45.src.rpm	LGPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+startup-notification-0.12-45.fc45.src.rpm	LGPL-2.0-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+steam-devices-1.0.0.101^git20260625.22ec85e-2.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/steam-devices
+stix-fonts-2.13b171-11.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/stix-fonts
+sudo-1.9.17-19.p2.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/sudo
+svt-av1-3.1.2-3.fc45.src.rpm	LicenseRef-BSD-3-Clause-Clear-WITH-AdditionRef-AOMPL-1.0 AND MIT AND ISC AND LicenseRef-Fedora-Public-Domain AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+switcheroo-control-3.0-9.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+system-config-printer-1.5.18-21.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+systemd-262.2-1.fc45.src.rpm	LGPL-2.1-or-later / LGPL-2.1-or-later AND MIT / LGPL-2.1-or-later AND MIT AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+taglib-2.3.2-3.fc45.src.rpm	(LGPL-2.1-only OR MPL-1.1) AND BSD-2-Clause AND LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tar-1.35-10.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tcl-9.0.4-1.fc45.src.rpm	TCL AND GPL-3.0-or-later WITH Bison-exception-2.2 AND BSD-3-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tesseract-5.5.5-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/tesseract
+tesseract-tessdata-4.1.0-13.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/tesseract-tessdata
+thermald-2.5.13-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+time-1.9-29.fc45.src.rpm	GPL-3.0-or-later AND GFDL-1.3-no-invariants-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tinysparql-3.12.0-2.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tinyxml2-11.0.0-6.fc45.src.rpm	Zlib	https://src.fedoraproject.org/rpms/tinyxml2
+toolbox-0.4-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/toolbox
+totem-pl-parser-3.26.7-4.fc45.src.rpm	LGPL-2.0-or-later AND (LGPL-2.1-or-later WITH GStreamer-exception-2005)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tpm2-tools-5.8-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/tpm2-tools
+tpm2-tss-4.2.3-1.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/tpm2-tss
+tree-pkg-2.3.1-2.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tslib-1.24-3.fc45.src.rpm	LGPL-2.1-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+twitter-twemoji-fonts-14.0.2-11.fc45.src.rpm	LicenseRef-Callaway-OFL AND Apache-2.0 AND LicenseRef-Callaway-CC-BY AND LicenseRef-Callaway-MIT	https://src.fedoraproject.org/rpms/twitter-twemoji-fonts
+twolame-0.4.0-10.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+tzdata-2026f-1.fc45.src.rpm	LicenseRef-Fedora-Public-Domain AND (GPL-2.0-only WITH ClassPath-exception-2.0)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+uchardet-0.0.8-11.fc45.src.rpm	MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+udftools-2.3-14.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+udisks2-2.12.0-1.fc45.src.rpm	GPL-2.0-or-later / LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+unar-1.10.8-17.fc45.src.rpm	LicenseRef-Callaway-LGPLv2+	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+unbound-1.26.3-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/unbound
+unzip-6.0-71.fc45.src.rpm	Info-ZIP	https://src.fedoraproject.org/rpms/unzip
+upower-1.91.6-1.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+uresourced-0.5.6-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+urw-base35-fonts-20200910-29.fc45.src.rpm	AGPL-3.0-only AND GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+usb_modeswitch-2.6.2-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+usb_modeswitch-data-20191128-16.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+usbmuxd-1.1.1^20251205git3ded00c-2.fc45.src.rpm	GPL-3.0-only OR GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+usbutils-019-3.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+userspace-rcu-0.15.6-2.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+util-linux-2.42.4-1.fc45.src.rpm	BSD-2-Clause / BSD-3-Clause / GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND LicenseRef-Fedora-Public-Domain / GPL-2.0-only AND GPL-2.0-or-later AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND LicenseRef-Fedora-Public-Domain / LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+v4l-utils-1.32.0-4.fc45.src.rpm	LGPL-2.1-or-later AND GPL-2.0-or-later AND IJG-short AND BSD-2-Clause	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+vazirmatn-fonts-33.003-17.fc45.src.rpm	OFL-1.1	https://src.fedoraproject.org/rpms/vazirmatn-fonts
+vid.stab-1.1.1-9.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+vim-9.2.1514-1.fc45.src.rpm	Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0 AND Apache-2.0 WITH Swift-exception	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+virt-what-1.27-6.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+virtualbox-guest-additions-7.2.22-1.fc45.src.rpm	GPL-3.0-only AND (GPL-3.0-only OR CDDL-1.0)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+vmaf-3.2.1-1.fc45.src.rpm	BSD-2-Clause-Patent	https://src.fedoraproject.org/rpms/vmaf
+vo-amrwbenc-0.1.3-25.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/vo-amrwbenc
+volume_key-0.3.12-33.fc45.src.rpm	GPL-2.0-only AND (MPL-1.1 OR GPL-2.0-or-later OR LGPL-2.1-or-later)	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+vulkan-loader-1.4.363.0-1.fc45.src.rpm	Apache-2.0	https://src.fedoraproject.org/rpms/vulkan-loader
+wavpack-5.9.0-3.fc45.src.rpm	BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/wavpack
+wayland-1.26.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/wayland
+webrtc-audio-processing-2.1-11.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/webrtc-audio-processing
+wget2-2.3.0-3.fc45.src.rpm	GPL-3.0-or-later AND LGPL-3.0-or-later AND GFDL-1.3-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+which-2.26-1.fc45.src.rpm	GPL-3.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+whois-5.6.6-2.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+wireguard-tools-1.0.20260223-2.fc45.src.rpm	GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+wireless-regdb-2026.09.03-1.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/wireless-regdb
+wireplumber-0.5.19-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/wireplumber
+wl-clipboard-2.3.0-2.fc45.src.rpm	GPL-3.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+words-3.0-64.fc45.src.rpm	LicenseRef-Fedora-Public-Domain	https://src.fedoraproject.org/rpms/words
+wpa_supplicant-2.12.1-1.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/wpa_supplicant
+wsdd-0.8-7.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/wsdd
+xcb-util-0.4.1-10.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/xcb-util
+xcb-util-cursor-0.1.6-3.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/xcb-util-cursor
+xcb-util-image-0.4.1-10.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/xcb-util-image
+xcb-util-keysyms-0.4.1-10.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/xcb-util-keysyms
+xcb-util-renderutil-0.3.10-10.fc45.src.rpm	X11-distribute-modifications-variant AND HPND-sell-variant	https://src.fedoraproject.org/rpms/xcb-util-renderutil
+xcb-util-wm-0.4.2-10.fc45.src.rpm	X11-distribute-modifications-variant	https://src.fedoraproject.org/rpms/xcb-util-wm
+xdg-dbus-proxy-0.1.9-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xdg-desktop-portal-1.22.2-1.fc45.src.rpm	LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xdg-desktop-portal-cosmic-1.12.0-2.fc45.src.rpm	(0BSD OR Apache-2.0 OR MIT) AND (Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT) AND (Apache-2.0 OR BSD-2-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause OR MIT) AND (Apache-2.0 OR BSD-3-Clause) AND (Apache-2.0 OR CC0-1.0 OR MIT-0) AND (Apache-2.0 OR CC0-1.0) AND (Apache-2.0 OR GPL-2.0-only) AND (Apache-2.0 OR LGPL-2.1-or-later OR MIT) AND (Apache-2.0 OR MIT OR Unlicense) AND (Apache-2.0 OR MIT OR Zlib) AND (Apache-2.0 OR MIT) AND (BSD-3-Clause OR MIT) AND (CC0-1.0 OR MIT-0) AND (LGPL-3.0-or-later OR MIT) AND (MIT OR Unlicense) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND CC0-1.0 AND GPL-3.0-only AND GPL-3.0-or-later AND ISC AND MIT AND MPL-2.0 AND NCSA AND Unicode-3.0 AND Zlib AND bzip2-1.0.6	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xdg-desktop-portal-gtk-1.15.3-6.fc45.src.rpm	LGPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xdg-user-dirs-0.20-2.fc45.src.rpm	GPL-2.0-or-later AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xdg-utils-1.2.1-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/xdg-utils
+xdriinfo-1.0.8-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/xdriinfo
+xevd-0.7.0-2.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/xevd
+xeve-0.7.0-2.fc45.src.rpm	BSD-3-Clause	https://src.fedoraproject.org/rpms/xeve
+xfsprogs-7.1.1-1.fc45.1.src.rpm	GPL-1.0-or-later AND LGPL-2.1-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xkbcomp-1.5.0-3.fc45.src.rpm	MIT-open-group AND HPND-DEC	https://src.fedoraproject.org/rpms/xkbcomp
+xkeyboard-config-2.48-4.fc45.src.rpm	HPND AND HPND-sell-variant AND X11 AND X11-distribute-modifications-variant AND MIT AND MIT-open-group AND xkeyboard-config-Zinoviev	https://src.fedoraproject.org/rpms/xkeyboard-config
+xmlsec1-1.3.11-7.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/xmlsec1
+xorg-x11-server-Xwayland-24.1.15-1.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/xorg-x11-server-Xwayland
+xprop-1.2.8-6.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/xprop
+xvidcore-1.3.7-20.fc45.src.rpm	GPL-2.0-or-later	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+xxhash-0.8.4-2.fc45.src.rpm	BSD-2-Clause	https://src.fedoraproject.org/rpms/xxhash
+xz-5.8.3-2.fc45.src.rpm	0BSD / 0BSD AND GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+yyjson-0.12.0-3.fc45.src.rpm	MIT	https://src.fedoraproject.org/rpms/yyjson
+zchunk-1.5.5-1.fc45.src.rpm	BSD-2-Clause AND MIT	https://src.fedoraproject.org/rpms/zchunk
+zeromq-4.3.5-24.fc45.src.rpm	MPL-2.0 AND BSD-3-Clause AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+zimg-3.0.6-3.fc44.src.rpm	WTFPL	https://src.fedoraproject.org/rpms/zimg
+zip-3.0-46.fc45.src.rpm	Info-ZIP	https://src.fedoraproject.org/rpms/zip
+zix-0.8.0-3.fc45.src.rpm	ISC	https://src.fedoraproject.org/rpms/zix
+zlib-ng-2.3.3-6.fc45.src.rpm	Zlib	https://src.fedoraproject.org/rpms/zlib-ng
+zram-generator-1.2.1-6.fc45.src.rpm	MIT AND (MIT OR Apache-2.0)	https://src.fedoraproject.org/rpms/zram-generator
+zstd-1.6.0-1.fc45.src.rpm	BSD-3-Clause OR GPL-2.0-only	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+zvbi-0.2.46-1.fc45.src.rpm	GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-2-Clause AND MIT	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/fedora-sources-1.20261226.1245-3.tar
+open-parts-of-our-programs-96f34a92.tar.xz	MPL-2.0: cosmic-settings-daemon-47c0e68, dbus-settings-bindings-895b6a1, libcosmic-b3ce212, libcosmic-be7937d, freedesktop-desktop-entry-0.8.4, option-ext-0.2.0	https://github.com/Nisulrocks/nsr-source/releases/download/1.20261226.1245/open-parts-of-our-programs-96f34a92.tar.xz
