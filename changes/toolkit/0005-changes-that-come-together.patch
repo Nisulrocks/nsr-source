@@ -1,0 +1,26 @@
+NSR: a changed theme reaches a program as one message for each file, and the program drew its whole
+window again after each of them: seventeen times for one new accent colour. Now messages that come
+within 25 ms of each other are one change.
+
+--- a/cosmic-config/src/dbus.rs
++++ b/cosmic-config/src/dbus.rs
+@@ -236,7 +236,18 @@
+                                 // The settings daemon has exited
+                                 break;
+                             };
+-                            let (errors, keys) = config.update_keys(&cosmic_config, &[args.key]);
++                            let mut changed = vec![args.key.to_string()];
++                            // A theme changes in many small steps. Take together what comes together.
++                            #[cfg(feature = "tokio")]
++                            ::tokio::time::sleep(::tokio::time::Duration::from_millis(25)).await;
++                            while let Some(Some(Change::Changes(c))) =
++                                futures::FutureExt::now_or_never(changes.next())
++                            {
++                                if let Ok(args) = c.args() {
++                                    changed.push(args.key.to_string());
++                                }
++                            }
++                            let (errors, keys) = config.update_keys(&cosmic_config, &changed);
+                             if !keys.is_empty()
+                                 && let Err(err) = tx
+                                     .send(Update {

@@ -1133,7 +1133,7 @@ index 0000000..567f8dd
 +/// The background is blurred as a whole, so no blur strips are requested behind a card.
 +pub const NO_BLUR_STRIPS: bool = true;
 diff --git a/src/time.rs b/src/time.rs
-index 7f62a41..a138b54 100644
+index 7f62a41..58574c4 100644
 --- a/src/time.rs
 +++ b/src/time.rs
 @@ -49,11 +49,16 @@ impl Time {
@@ -1155,3 +1155,35 @@ index 7f62a41..a138b54 100644
              now,
          }
      }
+@@ -122,20 +127,19 @@ pub fn tz_updates() -> Task<TimeZone> {
+ 
+ pub fn tick() -> Task<()> {
+     Task::stream(async_fn_stream::fn_stream(|emitter| async move {
+-        let mut timer = time::interval(time::Duration::from_secs(60));
+-        timer.set_missed_tick_behavior(time::MissedTickBehavior::Skip);
+-
+-        emitter.emit(()).await;
++        // NSR: look at the clock at each full second, but redraw only for a new minute. With a
++        // sleep of a whole minute a corrected time (the network answers after the login screen is
++        // there) showed up to a minute late.
++        let mut shown = None;
+         loop {
+-            timer.tick().await;
+-            emitter.emit(()).await;
+-
+-            // Calculate a delta if we're ticking per minute to keep ticks stable
+-            // Based on i3status-rust
+-            let current = jiff::Zoned::now().second() as u64 % 60;
+-            if current != 0 {
+-                timer.reset_after(time::Duration::from_secs(60 - current));
++            let now = jiff::Timestamp::now();
++            let minute = now.as_second().div_euclid(60);
++            if shown != Some(minute) {
++                shown = Some(minute);
++                emitter.emit(()).await;
+             }
++            let rest = 1000 - now.as_millisecond().rem_euclid(1000) as u64;
++            time::sleep(Duration::from_millis(rest)).await;
+         }
+     }))
+ }

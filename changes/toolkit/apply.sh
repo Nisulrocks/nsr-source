@@ -7,7 +7,7 @@ set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
 rev="$(sed -n 's/^libcosmic = .*rev = "\([0-9a-f]\{7\}\).*/\1/p' "$1")"
-sum="$(cat "$here"/*.patch | sha256sum | cut -c1-16)"
+sum="$(cat "$here"/*.patch "$here/apply.sh" | sha256sum | cut -c1-16)"
 found=
 for top in "$2"/git/checkouts/libcosmic-*/"$rev"; do
     [[ -d "$top" ]] || continue
@@ -26,9 +26,12 @@ for top in "$2"/git/checkouts/libcosmic-*/"$rev"; do
 done
 [[ -n "$found" ]] || { echo "toolkit: no libcosmic $rev in $2, run cargo fetch first" >&2; exit 1; }
 
-# Cargo takes such crates for unchangeable and would use what it built before.
+# Cargo takes such crates for unchangeable and would use what it built before. Every crate that a
+# repair touches is named here; older versions of Cargo keep them in other folders than newer ones.
 if [[ "$(cat "$3/.nsr-toolkit" 2>/dev/null)" != "$sum" ]]; then
-    rm -rf "$3"/*/{build/iced_winit,.fingerprint/iced_winit-*,build/iced_winit-*,build/libcosmic,.fingerprint/libcosmic-*,build/libcosmic-*}
+    for crate in iced_winit libcosmic cosmic-config; do
+        rm -rf "$3"/*/{build/"$crate",build/"$crate"-*,.fingerprint/"$crate"-*}
+    done
     mkdir -p "$3"
     echo "$sum" > "$3/.nsr-toolkit"
 fi
