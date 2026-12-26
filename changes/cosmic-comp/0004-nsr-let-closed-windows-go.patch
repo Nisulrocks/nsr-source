@@ -1,0 +1,41 @@
+NSR: a closed window leaves memory.
+
+Every entry of the window list that dock, menu bar and others get holds the window itself, and
+they keep their entries after "closed". Each closed window stayed behind with its picture, 2 MB
+for a window of 900 x 550. The entries now let go of the window when it is gone.
+
+--- a/src/wayland/protocols/toplevel_info.rs
++++ b/src/wayland/protocols/toplevel_info.rs
+@@ -92,6 +92,16 @@
+     pub fn in_workspace(&self, handle: &WorkspaceHandle) -> bool {
+         self.workspaces.contains(handle)
+     }
++
++    /// Lets go of a window that is gone. Programs may keep their entry of the window list for as
++    /// long as they like, and with it they kept the whole window, picture included, in memory.
++    fn release_window<W: Window + 'static>(&self) {
++        for (_info, handle) in &self.instances {
++            if let Some(data) = handle.data::<ToplevelHandleState<W>>() {
++                data.lock().unwrap().window = None;
++            }
++        }
++    }
+ }
+ 
+ pub struct ToplevelHandleStateInner<W: Window> {
+@@ -375,6 +385,7 @@
+             if let Some(handle) = state_inner.foreign_handle.take() {
+                 self.foreign_toplevel_list.remove_toplevel(&handle);
+             }
++            state_inner.release_window::<W>();
+             *state_inner = Default::default();
+             self.dirty = true;
+         }
+@@ -423,6 +434,7 @@
+                 if let Some(handle) = state.foreign_handle.take() {
+                     self.foreign_toplevel_list.remove_toplevel(&handle);
+                 }
++                state.release_window::<W>();
+                 *state = Default::default();
+                 dirty = true;
+                 false
