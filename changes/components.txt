@@ -1,5 +1,6 @@
-cosmic-comp 1.12.0-2.fc45 + 0001-nsr-prism-liquid-glass.patch 
+cosmic-comp 1.12.0-2.fc45 + 0001-nsr-prism-liquid-glass.patch 0002-nsr-one-picture-to-the-next.patch 
 cosmic-files 1.12.0-2.fc45 + 0001-quiet-line-below-the-path.patch 
 cosmic-greeter 1.12.0-1.fc45 + 0001-nsr-prism-login-and-lock-screen.patch 0002-toolkit-size-and-scale-changing-together.patch 
+cosmic-store 1.12.0-2.fc45 + 0001-nsr-open-at-once.patch 
 xdg-desktop-portal-cosmic 1.12.0-2.fc45 + 0001-quiet-line-below-the-path.patch 
 cosmic apps: display names changed by os/image/build/lib/rebrand.py (names only)

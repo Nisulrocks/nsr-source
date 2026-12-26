@@ -1,0 +1,374 @@
+NSR: the start-up screen fades into the login screen, and black into the desktop.
+
+The first frame is a copy of the start-up screen, so taking the display over cannot be seen; where
+the start-up screen was stopped early, its animation goes on. It fades away as soon as the login screen (or the desktop) has drawn itself. See
+src/backend/render/nsr_handover.rs.
+
+--- a/src/backend/render/mod.rs
++++ b/src/backend/render/mod.rs
+@@ -90,6 +90,7 @@
+ pub mod animations;
+ pub mod cursor;
+ pub mod element;
++pub mod nsr_handover;
+ pub mod shadow;
+ pub mod wayland;
+ use self::element::{AsGlowRenderer, CosmicElement};
+@@ -671,10 +672,13 @@
+         }
+     };
+ 
++    #[allow(unused_mut)]
++    let mut handover = nsr_handover::elements(renderer, output);
++
+     let shell_guard = shell.read();
+     let Some((previous_workspace, workspace)) = shell_guard.workspaces.active(output) else {
+         #[cfg(not(feature = "debug"))]
+-        return Ok(Vec::new());
++        return Ok(handover);
+         #[cfg(feature = "debug")]
+         return Ok(debug_elements);
+     };
+@@ -715,7 +719,10 @@
+         Ok(debug_elements)
+     }
+     #[cfg(not(feature = "debug"))]
+-    Ok(workspace_elements)
++    {
++        handover.extend(workspace_elements);
++        Ok(handover)
++    }
+ }
+ 
+ #[profiling::function]
+--- a/src/backend/render/nsr_handover.rs
++++ b/src/backend/render/nsr_handover.rs
+@@ -0,0 +1,317 @@
++// SPDX-License-Identifier: GPL-3.0-only
++
++//! NSR: one picture hands over to the next.
++//!
++//! The start-up screen is still visible when the login screen's compositor takes the display. Its
++//! very first frame is a copy of that picture, and on a fast computer, where the start-up screen
++//! was stopped early, its animation goes on from there. Once the login screen has drawn itself, the
++//! copy fades away. The desktop's compositor does the same with plain black. `NSR_HANDOVER` asks for
++//! it: `black`, or `splash:` and the milliseconds of the animation that were shown already.
++
++use std::{
++    path::Path,
++    sync::{LazyLock, OnceLock},
++    time::{Duration, Instant},
++};
++
++use smithay::{
++    backend::{
++        allocator::Fourcc,
++        renderer::{
++            element::{
++                Kind, RenderElement,
++                memory::{MemoryRenderBuffer, MemoryRenderBufferRenderElement},
++                utils::{Relocate, RelocateRenderElement, RescaleRenderElement},
++            },
++            utils::RendererSurfaceStateUserData,
++        },
++    },
++    desktop::layer_map_for_output,
++    output::Output,
++    utils::{Logical, Physical, Point, Rectangle, Scale, Size, Transform},
++    wayland::{
++        compositor::{TraversalAction, with_surface_tree_downward},
++        shell::wlr_layer::Layer,
++    },
++};
++
++use super::{AsGlowRenderer, CosmicElement, cursor::CursorRenderElement};
++use crate::shell::{CosmicMappedRenderElement, WorkspaceRenderElement};
++
++const FADE: Duration = Duration::from_millis(450);
++/// Something is wrong when nothing appeared after this long; whatever there is must be visible.
++const PATIENCE: Duration = Duration::from_secs(8);
++const ART: &str = "/usr/share/plymouth/themes/nsr";
++/// Seen by nsr-splash-end.service, which ends the start-up screen's program.
++const DONE: &str = "/run/cosmic-greeter/nsr-shown";
++
++// The timeline of nsr.script, in seconds.
++const CARD_IN: f32 = 0.35;
++const CARD_GOES: f32 = CARD_IN + 0.95;
++const CARD_OUT: f32 = 0.28;
++const DRAW: f32 = CARD_GOES + CARD_OUT;
++const DRAWN_IN: f32 = FRAMES as f32 / 50.0;
++const FRAMES: usize = 44;
++const MAIN: f32 = DRAW + 0.56;
++const MAIN_IN: f32 = 0.40;
++
++fn ease(t: f32) -> f32 {
++    let t = t.clamp(0.0, 1.0);
++    t * t * (3.0 - 2.0 * t)
++}
++
++/// One line of the company's card; they arrive one after the other and leave together.
++fn card(t: f32, late: f32) -> f32 {
++    ease((t - late) / CARD_IN) * (1.0 - ease((t - CARD_GOES) / CARD_OUT))
++}
++
++fn main_part(t: f32) -> f32 {
++    ease((t - MAIN) / MAIN_IN)
++}
++
++struct Art {
++    /// The finished picture is the last one; before it those of the N being drawn.
++    pictures: Vec<MemoryRenderBuffer>,
++    /// How visible it is at a time of the animation.
++    shown: fn(f32) -> f32,
++    size: Size<i32, Physical>,
++    /// The centre: a share of the display's height plus pixels of the 1x design.
++    share: f64,
++    offset: f64,
++}
++
++struct Handover {
++    /// The time of the animation at the first frame, and when that was.
++    from: f32,
++    begun: OnceLock<Instant>,
++    /// When the next picture was there.
++    ready: OnceLock<Instant>,
++    splash: bool,
++    black: MemoryRenderBuffer,
++    /// For ordinary and for very high displays, like `k` in nsr.script.
++    art: [OnceLock<Vec<Art>>; 2],
++}
++
++static HANDOVER: LazyLock<Option<Handover>> = LazyLock::new(|| {
++    let wish = std::env::var("NSR_HANDOVER").ok()?;
++    let (what, from) = wish.split_once(':').unwrap_or((wish.as_str(), ""));
++    if !matches!(what, "splash" | "black") {
++        return None;
++    }
++    Some(Handover {
++        // Without a time: long over.
++        from: from.parse::<u32>().map_or(60.0, |ms| ms as f32 / 1000.0),
++        begun: OnceLock::new(),
++        ready: OnceLock::new(),
++        splash: what == "splash",
++        black: bitmap(&[0, 0, 0, 255], 1, 1),
++        art: [OnceLock::new(), OnceLock::new()],
++    })
++});
++
++fn bitmap(bgra: &[u8], w: i32, h: i32) -> MemoryRenderBuffer {
++    MemoryRenderBuffer::from_slice(bgra, Fourcc::Argb8888, (w, h), 1, Transform::Normal, None)
++}
++
++/// The pieces of nsr.script that are still to be seen. Keep the places the same as in its
++/// `layout()`.
++fn load(k: i32, from: f32) -> Vec<Art> {
++    type Piece = (&'static str, f64, f64, fn(f32) -> f32);
++    let main: [Piece; 5] = [
++        ("logo", 0.44, 0.0, |t| if t >= DRAW { 1.0 } else { 0.0 }),
++        ("bar-fill", 0.44, 150.0, main_part),
++        ("bar-track", 0.44, 150.0, main_part),
++        ("version", 1.0, -92.0, main_part),
++        ("codename", 1.0, -62.0, main_part),
++    ];
++    let company: [Piece; 3] = [
++        ("company-by", 0.5, -74.0, |t| card(t, 0.0)),
++        ("company-ns", 0.5, -14.0, |t| card(t, 0.08)),
++        ("company-name", 0.5, 58.0, |t| card(t, 0.16)),
++    ];
++    let picture = |name: &str| read(&Path::new(ART).join(format!("{name}@{k}.png")));
++    main.into_iter()
++        .chain(company.into_iter().filter(|_| from < DRAW))
++        .filter_map(|(name, share, offset, shown)| {
++            let (bgra, w, h) = picture(name)?;
++            let mut pictures = Vec::new();
++            if name == "logo" && from < DRAW + DRAWN_IN {
++                pictures = (0..FRAMES)
++                    .filter_map(|n| picture(&format!("draw-{n}")))
++                    .filter(|p| (p.1, p.2) == (w, h))
++                    .map(|p| bitmap(&p.0, w, h))
++                    .collect();
++            }
++            pictures.push(bitmap(&bgra, w, h));
++            Some(Art {
++                pictures,
++                shown,
++                size: (w, h).into(),
++                share,
++                offset: offset * f64::from(k),
++            })
++        })
++        .collect()
++}
++
++fn read(path: &Path) -> Option<(Vec<u8>, i32, i32)> {
++    let file = std::io::BufReader::new(std::fs::File::open(path).ok()?);
++    let mut reader = png::Decoder::new(file).read_info().ok()?;
++    let mut pixels = vec![0; reader.output_buffer_size()?];
++    let info = reader.next_frame(&mut pixels).ok()?;
++    if (info.color_type, info.bit_depth) != (png::ColorType::Rgba, png::BitDepth::Eight) {
++        return None;
++    }
++    pixels.truncate(info.buffer_size());
++    for p in pixels.chunks_exact_mut(4) {
++        let mul = |c: u8| ((u16::from(c) * u16::from(p[3]) + 127) / 255) as u8;
++        (p[0], p[1], p[2]) = (mul(p[2]), mul(p[1]), mul(p[0]));
++    }
++    Some((pixels, info.width as i32, info.height as i32))
++}
++
++/// Whether the next picture can be seen: the login screen's wallpaper and what lies on it, or the
++/// desktop's wallpaper.
++fn there(output: &Output, splash: bool) -> bool {
++    let map = layer_map_for_output(output);
++    map.layers().any(|layer| {
++        let mut drawn = 0;
++        with_surface_tree_downward(
++            layer.wl_surface(),
++            (),
++            |_, _, _| TraversalAction::DoChildren(()),
++            |_, states, _| {
++                drawn += i32::from(
++                    states
++                        .data_map
++                        .get::<RendererSurfaceStateUserData>()
++                        .is_some_and(|data| data.lock().unwrap().buffer().is_some()),
++                );
++            },
++            |_, _, _| true,
++        );
++        drawn > 1 || (drawn == 1 && !splash && layer.layer() == Layer::Background)
++    })
++}
++
++impl Handover {
++    /// How much of the old picture is left on this display.
++    fn left(&self, output: &Output) -> f32 {
++        let ready = match self.ready.get() {
++            Some(ready) => *ready,
++            None if there(output, self.splash) || self.begun.get().is_some_and(|b| b.elapsed() > PATIENCE) => {
++                if self.splash {
++                    let _ = std::fs::write(DONE, "");
++                }
++                *self.ready.get_or_init(Instant::now)
++            }
++            None => return 1.0,
++        };
++        1.0 - ease(ready.elapsed().as_secs_f32() / FADE.as_secs_f32())
++    }
++}
++
++/// Whether frames are needed one after the other.
++pub fn going() -> bool {
++    HANDOVER
++        .as_ref()
++        .is_some_and(|h| h.ready.get().is_none_or(|ready| ready.elapsed() < FADE * 2))
++}
++
++/// The old picture, to go on top of everything else.
++pub fn elements<R>(renderer: &mut R, output: &Output) -> Vec<CosmicElement<R>>
++where
++    R: AsGlowRenderer,
++    R::TextureId: Send + Clone + 'static,
++    CosmicMappedRenderElement<R>: RenderElement<R>,
++    WorkspaceRenderElement<R>: RenderElement<R>,
++{
++    let Some(handover) = HANDOVER.as_ref().filter(|_| going()) else {
++        return Vec::new();
++    };
++    let Some(mode) = output.current_mode() else {
++        return Vec::new();
++    };
++    let left = handover.left(output);
++    if left <= 0.0 {
++        return Vec::new();
++    }
++
++    let scale = output.current_scale().fractional_scale();
++    let screen = output.current_transform().transform_size(mode.size);
++    let big = screen.h >= 1600;
++    let art = handover.art[usize::from(big)].get_or_init(|| {
++        if handover.splash {
++            load(if big { 2 } else { 1 }, handover.from)
++        } else {
++            Vec::new()
++        }
++    });
++    let now = handover.from + handover.begun.get_or_init(Instant::now).elapsed().as_secs_f32();
++    let mut place = |buffer: &MemoryRenderBuffer,
++                     visible: f32,
++                     whole: Size<i32, Logical>,
++                     at: Point<i32, Physical>,
++                     size: Size<i32, Physical>| {
++        // Sizes are given in the display's own units; the exact pixels come from the last step.
++        let logical: Size<i32, Logical> = size.to_f64().to_logical(scale).to_i32_ceil();
++        let drawn = logical.to_f64().to_physical(scale);
++        let exact = Scale::from((
++            f64::from(size.w) / drawn.w.max(1.0),
++            f64::from(size.h) / drawn.h.max(1.0),
++        ));
++        let element = MemoryRenderBufferRenderElement::from_buffer(
++            renderer,
++            Point::<f64, Physical>::from((0.0, 0.0)),
++            buffer,
++            Some(left * visible),
++            Some(Rectangle::from_size(whole.to_f64())),
++            Some(logical),
++            Kind::Unspecified,
++        )
++        .ok()?;
++        Some(CosmicElement::Cursor(RescaleRenderElement::from_element(
++            RescaleRenderElement::from_element(
++                RelocateRenderElement::from_element(
++                    CursorRenderElement::Static(element),
++                    at,
++                    Relocate::Absolute,
++                ),
++                at,
++                exact,
++            ),
++            at,
++            1.0,
++        )))
++    };
++
++    let mut elements = Vec::with_capacity(9);
++    for art in art {
++        let visible = (art.shown)(now);
++        if visible <= 0.0 {
++            continue;
++        }
++        // A picture of the N every 1/50 s, and then the finished one.
++        let n = (((now - DRAW).max(0.0) * 50.0) as usize).min(art.pictures.len() - 1);
++        let centre = f64::from(screen.h) * art.share + art.offset;
++        let at = Point::from((
++            (f64::from(screen.w) / 2.0 - f64::from(art.size.w) / 2.0) as i32,
++            (centre - f64::from(art.size.h) / 2.0) as i32,
++        ));
++        elements.extend(place(
++            &art.pictures[n],
++            visible,
++            Size::from((art.size.w, art.size.h)),
++            at,
++            art.size,
++        ));
++    }
++    elements.extend(place(
++        &handover.black,
++        1.0,
++        Size::from((1, 1)),
++        Point::from((0, 0)),
++        screen,
++    ));
++    elements
++}
+--- a/src/shell/mod.rs
++++ b/src/shell/mod.rs
+@@ -2422,7 +2422,7 @@
+     }
+ 
+     pub fn animations_going(&self) -> bool {
+-        self.workspaces.sets.values().any(|set| {
++        crate::backend::render::nsr_handover::going() || self.workspaces.sets.values().any(|set| {
+             set.previously_active
+                 .as_ref()
+                 .is_some_and(|(_, delta)| delta.is_animating())
