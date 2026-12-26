@@ -1,9 +1,24 @@
 NSR: the start-up screen fades into the login screen, and black into the desktop.
 
-The first frame is a copy of the start-up screen, so taking the display over cannot be seen; where
-the start-up screen was stopped early, its animation goes on. It fades away as soon as the login screen (or the desktop) has drawn itself. See
+The first frame is a copy of the start-up screen, so taking the display over cannot be seen. It
+fades away as soon as the login screen (or the desktop) has drawn itself. See
 src/backend/render/nsr_handover.rs.
 
+--- a/src/backend/kms/mod.rs
++++ b/src/backend/kms/mod.rs
+@@ -1095,11 +1095,11 @@
+ 
+         for device in self.drm_devices.values_mut() {
+             let now = clock.now();
++            // Displays that are about to be switched on, too: their first frames are drawn below.
+             let output_map = device
+                 .inner
+                 .surfaces
+                 .iter()
+-                .filter(|(_, s)| s.is_active())
+                 .map(|(crtc, surface)| (*crtc, surface.output.clone()))
+                 .collect::<HashMap<_, _>>();
+ 
 --- a/src/backend/render/mod.rs
 +++ b/src/backend/render/mod.rs
 @@ -90,6 +90,7 @@
@@ -43,16 +58,15 @@ src/backend/render/nsr_handover.rs.
  #[profiling::function]
 --- a/src/backend/render/nsr_handover.rs
 +++ b/src/backend/render/nsr_handover.rs
-@@ -0,0 +1,317 @@
+@@ -0,0 +1,262 @@
 +// SPDX-License-Identifier: GPL-3.0-only
 +
 +//! NSR: one picture hands over to the next.
 +//!
-+//! The start-up screen is still visible when the login screen's compositor takes the display. Its
-+//! very first frame is a copy of that picture, and on a fast computer, where the start-up screen
-+//! was stopped early, its animation goes on from there. Once the login screen has drawn itself, the
-+//! copy fades away. The desktop's compositor does the same with plain black. `NSR_HANDOVER` asks for
-+//! it: `black`, or `splash:` and the milliseconds of the animation that were shown already.
++//! The start-up screen's last picture is still visible when the login screen's compositor takes the
++//! display. Its very first frame is a copy of that picture, so the change cannot be seen. Once the
++//! login screen has drawn itself, the copy fades away. The desktop's compositor does the same with
++//! plain black. `NSR_HANDOVER` asks for it: `splash` or `black`.
 +
 +use std::{
 +    path::Path,
@@ -91,35 +105,13 @@ src/backend/render/nsr_handover.rs.
 +/// Seen by nsr-splash-end.service, which ends the start-up screen's program.
 +const DONE: &str = "/run/cosmic-greeter/nsr-shown";
 +
-+// The timeline of nsr.script, in seconds.
-+const CARD_IN: f32 = 0.35;
-+const CARD_GOES: f32 = CARD_IN + 0.95;
-+const CARD_OUT: f32 = 0.28;
-+const DRAW: f32 = CARD_GOES + CARD_OUT;
-+const DRAWN_IN: f32 = FRAMES as f32 / 50.0;
-+const FRAMES: usize = 44;
-+const MAIN: f32 = DRAW + 0.56;
-+const MAIN_IN: f32 = 0.40;
-+
 +fn ease(t: f32) -> f32 {
 +    let t = t.clamp(0.0, 1.0);
 +    t * t * (3.0 - 2.0 * t)
 +}
 +
-+/// One line of the company's card; they arrive one after the other and leave together.
-+fn card(t: f32, late: f32) -> f32 {
-+    ease((t - late) / CARD_IN) * (1.0 - ease((t - CARD_GOES) / CARD_OUT))
-+}
-+
-+fn main_part(t: f32) -> f32 {
-+    ease((t - MAIN) / MAIN_IN)
-+}
-+
 +struct Art {
-+    /// The finished picture is the last one; before it those of the N being drawn.
-+    pictures: Vec<MemoryRenderBuffer>,
-+    /// How visible it is at a time of the animation.
-+    shown: fn(f32) -> f32,
++    picture: MemoryRenderBuffer,
 +    size: Size<i32, Physical>,
 +    /// The centre: a share of the display's height plus pixels of the 1x design.
 +    share: f64,
@@ -127,8 +119,7 @@ src/backend/render/nsr_handover.rs.
 +}
 +
 +struct Handover {
-+    /// The time of the animation at the first frame, and when that was.
-+    from: f32,
++    /// When the first frame was drawn.
 +    begun: OnceLock<Instant>,
 +    /// When the next picture was there.
 +    ready: OnceLock<Instant>,
@@ -139,14 +130,11 @@ src/backend/render/nsr_handover.rs.
 +}
 +
 +static HANDOVER: LazyLock<Option<Handover>> = LazyLock::new(|| {
-+    let wish = std::env::var("NSR_HANDOVER").ok()?;
-+    let (what, from) = wish.split_once(':').unwrap_or((wish.as_str(), ""));
-+    if !matches!(what, "splash" | "black") {
++    let what = std::env::var("NSR_HANDOVER").ok()?;
++    if !matches!(what.as_str(), "splash" | "black") {
 +        return None;
 +    }
 +    Some(Handover {
-+        // Without a time: long over.
-+        from: from.parse::<u32>().map_or(60.0, |ms| ms as f32 / 1000.0),
 +        begun: OnceLock::new(),
 +        ready: OnceLock::new(),
 +        splash: what == "splash",
@@ -159,45 +147,26 @@ src/backend/render/nsr_handover.rs.
 +    MemoryRenderBuffer::from_slice(bgra, Fourcc::Argb8888, (w, h), 1, Transform::Normal, None)
 +}
 +
-+/// The pieces of nsr.script that are still to be seen. Keep the places the same as in its
-+/// `layout()`.
-+fn load(k: i32, from: f32) -> Vec<Art> {
-+    type Piece = (&'static str, f64, f64, fn(f32) -> f32);
-+    let main: [Piece; 5] = [
-+        ("logo", 0.44, 0.0, |t| if t >= DRAW { 1.0 } else { 0.0 }),
-+        ("bar-fill", 0.44, 150.0, main_part),
-+        ("bar-track", 0.44, 150.0, main_part),
-+        ("version", 1.0, -92.0, main_part),
-+        ("codename", 1.0, -62.0, main_part),
-+    ];
-+    let company: [Piece; 3] = [
-+        ("company-by", 0.5, -74.0, |t| card(t, 0.0)),
-+        ("company-ns", 0.5, -14.0, |t| card(t, 0.08)),
-+        ("company-name", 0.5, 58.0, |t| card(t, 0.16)),
-+    ];
-+    let picture = |name: &str| read(&Path::new(ART).join(format!("{name}@{k}.png")));
-+    main.into_iter()
-+        .chain(company.into_iter().filter(|_| from < DRAW))
-+        .filter_map(|(name, share, offset, shown)| {
-+            let (bgra, w, h) = picture(name)?;
-+            let mut pictures = Vec::new();
-+            if name == "logo" && from < DRAW + DRAWN_IN {
-+                pictures = (0..FRAMES)
-+                    .filter_map(|n| picture(&format!("draw-{n}")))
-+                    .filter(|p| (p.1, p.2) == (w, h))
-+                    .map(|p| bitmap(&p.0, w, h))
-+                    .collect();
-+            }
-+            pictures.push(bitmap(&bgra, w, h));
-+            Some(Art {
-+                pictures,
-+                shown,
-+                size: (w, h).into(),
-+                share,
-+                offset: offset * f64::from(k),
-+            })
++/// The finished picture of nsr.script. Keep the places the same as in its `layout()`.
++fn load(k: i32) -> Vec<Art> {
++    [
++        ("logo", 0.44, 0.0),
++        ("bar-fill", 0.44, 150.0),
++        ("bar-track", 0.44, 150.0),
++        ("version", 1.0, -92.0),
++        ("codename", 1.0, -62.0),
++    ]
++    .into_iter()
++    .filter_map(|(name, share, offset)| {
++        let (bgra, w, h) = read(&Path::new(ART).join(format!("{name}@{k}.png")))?;
++        Some(Art {
++            picture: bitmap(&bgra, w, h),
++            size: (w, h).into(),
++            share,
++            offset: offset * f64::from(k),
 +        })
-+        .collect()
++    })
++    .collect()
 +}
 +
 +fn read(path: &Path) -> Option<(Vec<u8>, i32, i32)> {
@@ -288,14 +257,13 @@ src/backend/render/nsr_handover.rs.
 +    let big = screen.h >= 1600;
 +    let art = handover.art[usize::from(big)].get_or_init(|| {
 +        if handover.splash {
-+            load(if big { 2 } else { 1 }, handover.from)
++            load(if big { 2 } else { 1 })
 +        } else {
 +            Vec::new()
 +        }
 +    });
-+    let now = handover.from + handover.begun.get_or_init(Instant::now).elapsed().as_secs_f32();
++    handover.begun.get_or_init(Instant::now);
 +    let mut place = |buffer: &MemoryRenderBuffer,
-+                     visible: f32,
 +                     whole: Size<i32, Logical>,
 +                     at: Point<i32, Physical>,
 +                     size: Size<i32, Physical>| {
@@ -310,7 +278,7 @@ src/backend/render/nsr_handover.rs.
 +            renderer,
 +            Point::<f64, Physical>::from((0.0, 0.0)),
 +            buffer,
-+            Some(left * visible),
++            Some(left),
 +            Some(Rectangle::from_size(whole.to_f64())),
 +            Some(logical),
 +            Kind::Unspecified,
@@ -331,22 +299,15 @@ src/backend/render/nsr_handover.rs.
 +        )))
 +    };
 +
-+    let mut elements = Vec::with_capacity(9);
++    let mut elements = Vec::with_capacity(6);
 +    for art in art {
-+        let visible = (art.shown)(now);
-+        if visible <= 0.0 {
-+            continue;
-+        }
-+        // A picture of the N every 1/50 s, and then the finished one.
-+        let n = (((now - DRAW).max(0.0) * 50.0) as usize).min(art.pictures.len() - 1);
 +        let centre = f64::from(screen.h) * art.share + art.offset;
 +        let at = Point::from((
 +            (f64::from(screen.w) / 2.0 - f64::from(art.size.w) / 2.0) as i32,
 +            (centre - f64::from(art.size.h) / 2.0) as i32,
 +        ));
 +        elements.extend(place(
-+            &art.pictures[n],
-+            visible,
++            &art.picture,
 +            Size::from((art.size.w, art.size.h)),
 +            at,
 +            art.size,
@@ -354,7 +315,6 @@ src/backend/render/nsr_handover.rs.
 +    }
 +    elements.extend(place(
 +        &handover.black,
-+        1.0,
 +        Size::from((1, 1)),
 +        Point::from((0, 0)),
 +        screen,
