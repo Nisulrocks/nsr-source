@@ -952,10 +952,10 @@ index 7b24f20..8084b1c 100644
          .build()
 diff --git a/src/nsr_style.rs b/src/nsr_style.rs
 new file mode 100755
-index 0000000..567f8dd
+index 0000000..c7a7e2f
 --- /dev/null
 +++ b/src/nsr_style.rs
-@@ -0,0 +1,176 @@
+@@ -0,0 +1,219 @@
 +// NSR (Prism) look for the login and lock screens.
 +// Copyright 2026 NS (Nisulrocks Studios). Part of NSR's cosmic-greeter patch set, GPL-3.0-only.
 +//
@@ -972,8 +972,56 @@ index 0000000..567f8dd
 +    Color::from_rgba(1.0, 1.0, 1.0, alpha)
 +}
 +
-+/// Date above a large, light-weight time, centred.
++/// "9:41 PM" as what stands before the figures, the figures, and what stands after them. Some
++/// languages put the half of the day first.
++fn parts(time: &str) -> (String, String, String) {
++    let Some(first) = time.find(char::is_numeric) else {
++        return (String::new(), time.to_string(), String::new());
++    };
++    let last = time.rfind(char::is_numeric).unwrap_or(first);
++    let end = last + time[last..].chars().next().map_or(0, char::len_utf8);
++    // Small capitals need no dots: "p. m." is "PM".
++    let word = |s: &str| {
++        s.chars()
++            .filter(|c| !c.is_whitespace() && *c != '.')
++            .collect::<String>()
++            .to_uppercase()
++    };
++    (word(&time[..first]), time[first..end].to_string(), word(&time[end..]))
++}
++
++/// Date above a large, light-weight time, centred. AM and PM are small and stand beside the
++/// figures, on the same line as them; the figures stay in the middle of the screen.
 +pub fn clock<'a, M: 'a>(time: &crate::time::Time, military_time: bool) -> Element<'a, M> {
++    let (before, figures, after) = parts(&time.format_time(military_time));
++    let half = |word: String, side: Alignment| {
++        widget::container(
++            widget::text(word)
++                .size(26.0)
++                .font(cosmic::font::semibold())
++                .class(theme::Text::Color(white(0.80))),
++        )
++        .width(Length::Fixed(90.0))
++        .align_x(side)
++        // The line the figures stand on, not the lower edge of their box.
++        .padding([0.0, 0.0, 26.0, 0.0])
++    };
++    let alone = before.is_empty() && after.is_empty();
++    let figures = widget::text(figures)
++        .size(104.0)
++        .font(cosmic::font::light())
++        .class(theme::Text::Color(WHITE));
++    let time_row: Element<'a, M> = if alone {
++        figures.into()
++    } else {
++        widget::row::with_capacity(3)
++            .spacing(6.0)
++            .align_y(Alignment::End)
++            .push(half(before, Alignment::End))
++            .push(figures)
++            .push(half(after, Alignment::Start))
++            .into()
++    };
 +    widget::column::with_capacity(2)
 +        .spacing(0.0)
 +        .align_x(Alignment::Center)
@@ -984,12 +1032,7 @@ index 0000000..567f8dd
 +                .font(cosmic::font::semibold())
 +                .class(theme::Text::Color(white(0.92))),
 +        )
-+        .push(
-+            widget::text(time.format_time(military_time))
-+                .size(104.0)
-+                .font(cosmic::font::light())
-+                .class(theme::Text::Color(WHITE)),
-+        )
++        .push(time_row)
 +        .into()
 +}
 +
