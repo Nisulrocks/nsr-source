@@ -1,0 +1,4 @@
+# See cosmic-comp/fixed-crates
+zbus 6.5.0 6.9.0
+zbus 5.19.0 5.19.1
+serde_json 1.0.154 1.0.157

@@ -39,6 +39,23 @@ for spec in "$@"; do
     rpmbuild --define "_topdir $top" -bp "$top/SPECS/$name.spec" >/dev/null
 
     src="$(dirname "$(find "$top/BUILD" -maxdepth 3 -name Cargo.toml -path "*$name*" | sort | head -1)")"
+    # Bundled crates with a known flaw make room for the version without it.
+    if [[ -f "$here/$name/fixed-crates" ]]; then
+        (
+            cd "$src"
+            settings=.cargo/config.toml; [[ -f "$settings" ]] || settings=.cargo/config
+            mv "$settings" "$work/settings"
+            export CARGO_HOME="$CARGO_TARGET_DIR/cargo-home"
+            grep -v '^#' "$here/$name/fixed-crates" | while read -r crate old new; do
+                echo "    $crate $old -> $new"
+                cargo update --quiet -p "$crate@$old" --precise "$new"
+            done
+            rm -rf vendor
+            cargo vendor --quiet --locked vendor >/dev/null
+            # They say that every crate comes from "vendor", which is as true as before.
+            mv "$work/settings" "$settings"
+        )
+    fi
     for p in "$here/$name"/*.patch; do
         echo "    applying $(basename "$p")"
         patch -d "$src" -p1 --forward --no-backup-if-mismatch < "$p"
@@ -56,6 +73,8 @@ for spec in "$@"; do
         install -Dm0755 "$CARGO_TARGET_DIR/release/$bin" "$out/usr/bin/$bin"
         strip "$out/usr/bin/$bin"
     done
+    # Which version of every library is inside: tools/release/check-holes.sh reads it.
+    install -Dm0644 "$src/Cargo.lock" "$out/usr/share/nsr/libraries/$name.lock"
     echo "$name $evr + $(cd "$here/$name" && ls *.patch | tr '\n' ' ')" > "$out/usr/share/nsr/components.d/$name"
     rm -rf "$work" "$top"
 done

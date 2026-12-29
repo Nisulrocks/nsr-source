@@ -19,7 +19,7 @@ NSR's own programs (the dock, Settings, Files, the App Store and so on) are sepa
 
 1. Look up your version in *About This Computer*, for example 1.20261226.1245.
 2. Open the list of that version in [`versions/`](versions) and search for the program.
-3. The address in the last column is the file with its source. The Linux kernel, the compositor and the login screen are single files. The others are together in the `fedora-sources` archives.
+3. The address in the last column is the file with its source. The Linux kernel, the compositor and the login screen are single files. The others are together in the `fedora-sources` archives. Libraries that we build newer than Fedora are in `newer-libraries`.
 
 Packages with licences that don't ask for the source, such as MIT and BSD, are in the list too. Their address leads to Fedora.
 
@@ -29,8 +29,8 @@ Each version also has a [tag](https://github.com/Nisulrocks/nsr-source/tags) wit
 
 | Program | Changes |
 |---|---|
-| `cosmic-comp`, the compositor | Our glass, the fade from the start-up screen, X11 only when an app needs it, closed windows leave memory at once |
-| `cosmic-greeter`, the login and lock screen | Our layout, two repairs |
+| `cosmic-comp`, the compositor | Our glass, the fade from the start-up screen, X11 only when an app needs it, closed windows leave memory at once, newer versions of libraries with known holes (`fixed-crates`) |
+| `cosmic-greeter`, the login and lock screen | Our layout, two repairs, the pause after wrong passwords, newer libraries (`fixed-crates`) |
 | `libcosmic` with its copy of iced, the toolkit | The repairs in `changes/toolkit` |
 | COSMIC programs, where a version still has them | Only the names they show (`changes/rebrand.py`) |
 
