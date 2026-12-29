@@ -1,6 +1,6 @@
-Open source libraries inside NSR's own programs, as of NSR 1.20261229.2039
+Open source libraries inside NSR's own programs, as of NSR 1.20261230.0336
 
-568 libraries. The number of a text says where to find it further down.
+569 libraries. The number of a text says where to find it further down.
 
 ab_glyph 0.2.33
     Apache-2.0; by Alex Butler
@@ -2687,12 +2687,12 @@ yoke-derive 0.8.4
     https://github.com/unicode-org/icu4x
     text 154
 
-zbus 5.19.1
+zbus 5.19.2
     MIT; by Zeeshan Ali Khan
     https://github.com/z-galaxy/zbus/
     text 313
 
-zbus 6.9.0
+zbus 6.10.0
     MIT; by Zeeshan Ali Khan
     https://github.com/z-galaxy/zbus/
     text 313
@@ -2707,12 +2707,12 @@ zbus-lockstep-macros 0.5.2
     https://github.com/luukvanderduim/zbus-lockstep
     text 3
 
-zbus_macros 5.19.1
+zbus_macros 5.19.2
     MIT; by Marc-André Lureau, Zeeshan Ali Khan
     https://github.com/z-galaxy/zbus/
     text 313
 
-zbus_macros 6.9.0
+zbus_macros 6.10.0
     MIT; by Marc-André Lureau, Zeeshan Ali Khan
     https://github.com/z-galaxy/zbus/
     text 313
@@ -2722,7 +2722,7 @@ zbus_names 4.3.5
     https://github.com/z-galaxy/zbus/
     text 313
 
-zbus_utils 6.2.0
+zbus_utils 6.2.1
     MIT; by Zeeshan Ali Khan, turbocooler
     https://github.com/z-galaxy/zbus/
     text 313
@@ -2797,12 +2797,17 @@ zocket 0.2.1
     https://github.com/z-galaxy/zocket
     text 320
 
+zocket 0.3.0
+    MIT; by Zeeshan Ali Khan
+    https://github.com/z-galaxy/zocket
+    text 320
+
 zoter 0.3.0
     MIT; by Zeeshan Ali Khan
     https://github.com/z-galaxy/zoter
     text 321
 
-zruntime 0.2.5
+zruntime 0.3.1
     MIT; by Zeeshan Ali Khan
     https://github.com/z-galaxy/zruntime
     text 322
@@ -2827,7 +2832,7 @@ zune-jpeg 0.5.17
     https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
     text 16, 323, 324
 
-zvariant 5.15.1
+zvariant 5.15.2
     MIT; by Zeeshan Ali Khan
     https://github.com/z-galaxy/zbus/
     text 313
@@ -2837,7 +2842,7 @@ zvariant_derive 5.15.1
     https://github.com/z-galaxy/zbus/
     text 313
 
-zvariant_utils 4.2.0
+zvariant_utils 4.2.1
     MIT; by Zeeshan Ali Khan, turbocooler
     https://github.com/z-galaxy/zbus/
     text 3
@@ -23023,9 +23028,10 @@ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-The broadcast channel (`src/broadcast.rs`), its tests (`src/tests/broadcast.rs`) and its
-benchmark (`benches/broadcast.rs`) come from the async-broadcast crate
-(https://github.com/smol-rs/async-broadcast), under the license above and this notice:
+The broadcast channel (`src/broadcast/` and `src/sync/broadcast.rs`), its tests
+(`src/tests/broadcast.rs`) and its benchmark (`benches/broadcast.rs`) come from the
+async-broadcast crate (https://github.com/smol-rs/async-broadcast), under the license above and
+this notice:
 
 Copyright (c) 2020 Yoshua Wuyts, Stjepan Glavina & Zeeshan Ali Khan
 

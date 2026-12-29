@@ -195,7 +195,7 @@ no longer ends the desktop: the renderer for it gets the shaders that glass need
 +const PATIENCE: Duration = Duration::from_secs(8);
 +const ART: &str = "/usr/share/plymouth/themes/nsr";
 +/// Seen by nsr-splash-end.service, which ends the start-up screen's program.
-+const DONE: &str = "/run/cosmic-greeter/nsr-shown";
++const DONE: &str = "/run/nsr-login/nsr-shown";
 +
 +fn ease(t: f32) -> f32 {
 +    let t = t.clamp(0.0, 1.0);
