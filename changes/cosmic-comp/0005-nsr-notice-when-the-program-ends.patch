@@ -1,0 +1,51 @@
+NSR: signing in and logging out never hang.
+
+The compositor looked whether its program (the login screen, or the desktop) is over only after
+some other event. In about one of five starts of our test machines it looked a moment too early,
+and the login screen stayed on "Authenticating..." for five seconds. Now the kernel wakes it.
+
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -106,10 +106,30 @@
+             } else {
+                 None
+             };
++            if let Some(child) = &self.common.kiosk_child {
++                wake_when_over(child, &self.common.event_loop_handle);
++            }
+         });
+     }
+ }
+ 
++/// NSR: the loop looks after the child only when something happens, and the last thing a child does
++/// is to hang up, a moment before it is gone. Looked at in that moment it still runs, and nothing
++/// else would happen: signing in and logging out hung until somebody moved the mouse, or for the
++/// five seconds after which greetd ends the login screen by force. The kernel says when it is over.
++fn wake_when_over(child: &process::Child, handle: &calloop::LoopHandle<'static, State>) {
++    use rustix::process::{Pid, PidfdFlags, pidfd_open};
++    let over = pidfd_open(Pid::from_child(child), PidfdFlags::NONBLOCK).map(|fd| {
++        let source = Generic::new(fd, Interest::READ, Mode::Level);
++        handle.insert_source(source, |_, _, _| Ok(PostAction::Remove))
++    });
++    match over {
++        Ok(Ok(_)) => {}
++        Ok(Err(err)) => warn!(?err, "Will notice late when the command ends"),
++        Err(err) => warn!(?err, "Will notice late when the command ends"),
++    }
++}
++
+ /// Started with `--session`: the child command is a desktop session, not a kiosk app.
+ pub static DESKTOP_SESSION: std::sync::atomic::AtomicBool =
+     std::sync::atomic::AtomicBool::new(false);
+@@ -255,6 +275,11 @@
+                 }
+             }
+         }
++
++        // NSR: and come back to stop, instead of with the next event
++        if state.common.should_stop {
++            state.common.event_loop_signal.wakeup();
++        }
+     })?;
+ 
+     // kill kiosk child if loop exited

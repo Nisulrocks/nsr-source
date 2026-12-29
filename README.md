@@ -29,7 +29,7 @@ Each version also has a [tag](https://github.com/Nisulrocks/nsr-source/tags) wit
 
 | Program | Changes |
 |---|---|
-| `cosmic-comp`, the compositor | Our glass, the fade from the start-up screen, X11 only when an app needs it, closed windows leave memory at once, newer versions of libraries with known holes (`fixed-crates`) |
+| `cosmic-comp`, the compositor | Our glass, the fade from the start-up screen, X11 only when an app needs it, closed windows leave memory at once, no waiting when the login screen is done, newer versions of libraries with known holes (`fixed-crates`) |
 | `cosmic-greeter`, the login and lock screen | Our layout, two repairs, the pause after wrong passwords, newer libraries (`fixed-crates`) |
 | `libcosmic` with its copy of iced, the toolkit | The repairs in `changes/toolkit` |
 | COSMIC programs, where a version still has them | Only the names they show (`changes/rebrand.py`) |
