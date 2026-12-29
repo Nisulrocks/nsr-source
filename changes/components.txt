@@ -1,3 +1,3 @@
 cosmic-comp 1.12.0-2.fc45 + 0001-nsr-prism-liquid-glass.patch 0002-nsr-one-picture-to-the-next.patch 0003-nsr-x11-on-demand.patch 0004-nsr-let-closed-windows-go.patch 0005-nsr-notice-when-the-program-ends.patch 
-cosmic-greeter 1.12.0-1.fc45 + 0001-nsr-prism-login-and-lock-screen.patch 0002-toolkit-size-and-scale-changing-together.patch 0003-toolkit-sleep-until-the-cursor-blinks.patch 0004-wait-after-wrong-passwords.patch 
+cosmic-greeter 1.12.0-1.fc45 + 0001-nsr-prism-login-and-lock-screen.patch 0002-toolkit-size-and-scale-changing-together.patch 0003-toolkit-sleep-until-the-cursor-blinks.patch 0004-wait-after-wrong-passwords.patch 0005-own-lock-screen.patch 
 cosmic apps: display names changed by rebrand.py (names only)
