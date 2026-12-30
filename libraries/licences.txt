@@ -1,4 +1,4 @@
-Open source libraries inside NSR's own programs, as of NSR 1.20261230.2345
+Open source libraries inside NSR's own programs, as of NSR 1.20261231.0213
 
 599 libraries. The number of a text says where to find it further down.
 
