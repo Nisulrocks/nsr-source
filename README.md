@@ -30,11 +30,10 @@ Each version also has a [tag](https://github.com/Nisulrocks/nsr-source/tags) wit
 | Program | Changes |
 |---|---|
 | `libcosmic` with its copy of iced, the toolkit | The repairs in `changes/toolkit` |
-| COSMIC programs, where a version still has them | Only the names they show (`changes/rebrand.py`) |
 
 Everything else is Fedora's, unchanged. That includes the Linux kernel.
 
-Versions up to 1.20261230.0336 also had a changed `cosmic-comp`, COSMIC's compositor. NSR has its own window system since then. The changes, and the script that builds them, are in `changes/` under the [tag](https://github.com/Nisulrocks/nsr-source/tags) of each of those versions.
+Versions up to 1.20261230.0336 also had a changed `cosmic-comp`, COSMIC's compositor. NSR has its own window system since then. Versions up to 1.20261231.0213 had other names in `xdg-desktop-portal-cosmic`, changed by a script called `rebrand.py`. The changes, and the script that builds them, are in `changes/` under the [tag](https://github.com/Nisulrocks/nsr-source/tags) of each of those versions.
 
 ## Something missing?
 
@@ -42,6 +41,6 @@ Versions up to 1.20261230.0336 also had a changed `cosmic-comp`, COSMIC's compos
 
 ## Licences
 
-Each program stays under its own licence. Our changes are under the licence of the program they belong to: MPL-2.0 for `libcosmic`. `apply.sh` and `rebrand.py` are under GPL-3.0-only.
+Each program stays under its own licence. Our changes are under the licence of the program they belong to: MPL-2.0 for `libcosmic`. `apply.sh` is under GPL-3.0-only.
 
 Linux is a registered trademark of Linus Torvalds, Fedora is a trademark of Red Hat, Inc., COSMIC is a trademark of System76, Inc. NSR is not affiliated with or endorsed by any of them.

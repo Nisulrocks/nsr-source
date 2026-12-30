@@ -1,1 +1,1 @@
-cosmic apps: display names changed by rebrand.py (names only)
+libcosmic and iced, the toolkit inside NSR programs: the repairs in /usr/share/nsr/source/toolkit
