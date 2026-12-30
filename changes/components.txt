@@ -1,2 +1,1 @@
-cosmic-comp 1.12.0-2.fc45 + 0001-nsr-prism-liquid-glass.patch 0002-nsr-one-picture-to-the-next.patch 0003-nsr-x11-on-demand.patch 0004-nsr-let-closed-windows-go.patch 0005-nsr-notice-when-the-program-ends.patch 
 cosmic apps: display names changed by rebrand.py (names only)

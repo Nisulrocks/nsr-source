@@ -1,5 +1,0 @@
-# Libraries that Fedora's package brings in a version with a known flaw: name, version it has,
-# version it gets. `tools/release/check-holes.sh` says when something is missing here.
-zbus 6.2.1 6.10.0
-serde_json 1.0.154 1.0.157
-url 2.5.8 2.5.9

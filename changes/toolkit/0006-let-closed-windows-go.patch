@@ -1,0 +1,26 @@
+NSR: every program with this toolkit watches the list of open windows, and never told the window
+system that it is done with one that was closed. The window system then has to remember all of them
+for as long as the program runs.
+
+--- a/iced/winit/src/platform_specific/wayland/handlers/toplevel.rs
++++ b/iced/winit/src/platform_specific/wayland/handlers/toplevel.rs
+@@ -55,9 +55,17 @@
+         &mut self,
+         _conn: &Connection,
+         _qh: &QueueHandle<Self>,
+-        _toplevel: &ext_foreign_toplevel_handle_v1::ExtForeignToplevelHandleV1,
++        toplevel: &ext_foreign_toplevel_handle_v1::ExtForeignToplevelHandleV1,
+     ) {
+-        // TODO
++        if let Some(more) = self
++            .toplevel_info
++            .as_ref()
++            .and_then(|all| all.info(toplevel))
++            .and_then(|info| info.cosmic_toplevel.clone())
++        {
++            more.destroy();
++        }
++        toplevel.destroy();
+     }
+ }
+ 

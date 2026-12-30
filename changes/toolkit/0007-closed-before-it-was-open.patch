@@ -1,0 +1,48 @@
+NSR: opening a sheet (a menu, a panel, whatever lies on the desktop) takes a detour of a few steps
+through the program, closing it does not. Whoever closed one in the moment it opened was too early:
+there was nothing to close yet, and then it opened and stayed, for ever and over everything.
+
+--- a/iced/winit/src/platform_specific/wayland/event_loop/mod.rs
++++ b/iced/winit/src/platform_specific/wayland/event_loop/mod.rs
+@@ -408,6 +408,7 @@
+                         blur_surfaces: HashMap::new(),
+                         corner_radii: HashMap::new(),
+                         layer_surfaces: Vec::new(),
++                        gone_early: Vec::new(),
+                         popmgr: PopupManager::default(),
+                         lock_surfaces: Vec::new(),
+                         subsurfaces: Vec::new(),
+--- a/iced/winit/src/platform_specific/wayland/event_loop/state.rs
++++ b/iced/winit/src/platform_specific/wayland/event_loop/state.rs
+@@ -429,6 +429,8 @@
+     /// `WindowUpdate` or buffer on the associated with it `WindowHandle`.
+     pub(crate) windows: Vec<SctkWindow>,
+     pub(crate) layer_surfaces: Vec<SctkLayerSurface>,
++    /// NSR: sheets that were closed before they were made
++    pub(crate) gone_early: Vec<core::window::Id>,
+     pub(crate) popmgr: PopupManager,
+     pub(crate) subsurfaces: Vec<SctkSubsurface>,
+     pub(crate) lock_surfaces: Vec<SctkLockSurface>,
+@@ -1185,6 +1187,10 @@
+                                         id: wl_surface.clone(),
+                                     }
+                                 );
++                                if let Some(i) = self.gone_early.iter().position(|g| *g == id) {
++                                    self.gone_early.remove(i);
++                                    return self.handle_action(Action::LayerSurface(platform_specific::wayland::layer_surface::Action::Destroy(id)));
++                                }
+                             }
+                         }
+                         platform_specific::wayland::layer_surface::Action::Size {
+@@ -1243,6 +1249,11 @@
+                                             id: l.surface.wl_surface().clone(),
+                                     }
+                                 );
++                            } else {
++                                if self.gone_early.len() >= 64 {
++                                    self.gone_early.remove(0);
++                                }
++                                self.gone_early.push(id);
+                             }
+                         },
+                         platform_specific::wayland::layer_surface::Action::Anchor { id, anchor } => {

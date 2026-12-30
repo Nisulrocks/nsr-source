@@ -2,7 +2,7 @@
 
 NSR 1 by Nisulrocks Studios is based on Fedora Linux. Many programs in it are under licences such as the GNU GPL, which give you a right to their source code. This is where you get it.
 
-NSR's own programs (the dock, Settings, Files, the App Store and so on) are separate programs and are not here.
+NSR's own programs (the window system, the dock, Settings, Files, the App Store and so on) are separate programs and are not here.
 
 **Website: https://nisulrocks.github.io/nsr/**
 
@@ -10,7 +10,7 @@ NSR's own programs (the dock, Settings, Files, the App Store and so on) are sepa
 
 | | |
 |---|---|
-| [`changes/`](changes) | Everything we changed in other people's programs, and the scripts that build them |
+| [`changes/`](changes) | Everything we changed in other people's programs |
 | [`versions/`](versions) | One list per version of NSR: each source package, its licence, and where its source is |
 | [`libraries/licences.txt`](libraries/licences.txt) | The open source libraries inside NSR's own programs, with their licence texts |
 | [Releases](https://github.com/Nisulrocks/nsr-source/releases) | The source packages themselves, as Fedora published and signed them |
@@ -19,7 +19,7 @@ NSR's own programs (the dock, Settings, Files, the App Store and so on) are sepa
 
 1. Look up your version in *About This Computer*, for example 1.20261226.1245.
 2. Open the list of that version in [`versions/`](versions) and search for the program.
-3. The address in the last column is the file with its source. The Linux kernel, the compositor and the login screen are single files. The others are together in the `fedora-sources` archives. Libraries that we build newer than Fedora are in `newer-libraries`.
+3. The address in the last column is the file with its source. The Linux kernel is a file of its own, and so are COSMIC's compositor and login screen in older versions. The others are together in the `fedora-sources` archives.
 
 Packages with licences that don't ask for the source, such as MIT and BSD, are in the list too. Their address leads to Fedora.
 
@@ -29,21 +29,12 @@ Each version also has a [tag](https://github.com/Nisulrocks/nsr-source/tags) wit
 
 | Program | Changes |
 |---|---|
-| `cosmic-comp`, the compositor | Our glass, the fade from the start-up screen, X11 only when an app needs it, closed windows leave memory at once, no waiting when the login screen is done, newer versions of libraries with known holes (`fixed-crates`) |
 | `libcosmic` with its copy of iced, the toolkit | The repairs in `changes/toolkit` |
 | COSMIC programs, where a version still has them | Only the names they show (`changes/rebrand.py`) |
 
 Everything else is Fedora's, unchanged. That includes the Linux kernel.
 
-## Building the changed programs
-
-On Fedora 45, as root, with the `cosmic-comp` package of the version named in `changes/components.txt` installed:
-
-```
-bash changes/build.sh /tmp/out cosmic-comp
-```
-
-The script fetches Fedora's source package, applies the patches and builds it the way Fedora does. The finished program is then in `/tmp/out/usr/bin`.
+Versions up to 1.20261230.0336 also had a changed `cosmic-comp`, COSMIC's compositor. NSR has its own window system since then. The changes, and the script that builds them, are in `changes/` under the [tag](https://github.com/Nisulrocks/nsr-source/tags) of each of those versions.
 
 ## Something missing?
 
@@ -51,6 +42,6 @@ The script fetches Fedora's source package, applies the patches and builds it th
 
 ## Licences
 
-Each program stays under its own licence. Our changes are under the licence of the program they belong to: GPL-3.0-only for `cosmic-comp`, MPL-2.0 for `libcosmic`. `build.sh`, `apply.sh` and `rebrand.py` are under GPL-3.0-only as well.
+Each program stays under its own licence. Our changes are under the licence of the program they belong to: MPL-2.0 for `libcosmic`. `apply.sh` and `rebrand.py` are under GPL-3.0-only.
 
 Linux is a registered trademark of Linus Torvalds, Fedora is a trademark of Red Hat, Inc., COSMIC is a trademark of System76, Inc. NSR is not affiliated with or endorsed by any of them.
